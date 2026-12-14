@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handbook · Units &amp; Measurement · Physics from First Principles</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/notes.css">
+  <script defer src="js/notes.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Physics from First Principles</div>
+  <h1>Units &amp; Measurement: Handbook</h1>
+  <p class="sub">What to remember · What to be careful about · Class 11 Chapter 1</p>
+  <nav class="tabs">
+    <a class="navlink" href="./?chapter=units-dimensions">Concepts &amp; practice</a>
+    <a class="navlink" href="notes-units-dimensions.html">Lecture notes</a>
+    <a class="navlink active" href="handbook-units-dimensions.html">Handbook</a>
+  </nav>
+</header>
+
+<main class="notes">
+  <button class="btn small print-btn">Print / save as PDF</button>
+  <div class="legend">
+    <span class="dM">M</span><span class="dL">L</span><span class="dT">T</span><span class="dI">I</span><span class="dK">K</span>
+    <span class="c-key">■ Remember</span><span class="c-warn">■ Be careful</span><span class="c-tip">■ Exam tip</span>
+  </div>
+
+  <h2><span class="n">A</span>Must remember</h2>
+  <div class="two">
+    <div class="box key"><b>Units</b>
+      <ul>
+        <li>$n_1u_1 = n_2u_2$, so $n \propto 1/u$.</li>
+        <li>$n_2 = n_1\left(\frac{M_1}{M_2}\right)^{a}\left(\frac{L_1}{L_2}\right)^{b}\left(\frac{T_1}{T_2}\right)^{c}$</li>
+        <li>7 SI base units: m, kg, s, A, K, mol, cd.</li>
+      </ul>
+    </div>
+    <div class="box key"><b>Homogeneity</b>
+      <ul>
+        <li>Only like quantities add or equate.</li>
+        <li>$\sin(\cdot)$, $\cos(\cdot)$, $e^{(\cdot)}$, $\log(\cdot)$: argument and result are dimensionless.</li>
+        <li>Wrong dimensions ⇒ wrong. Right dimensions ⇒ <em>maybe</em> right.</li>
+      </ul>
+    </div>
+    <div class="box key"><b>Method of dimensions</b>
+      <ul>
+        <li>$Q = k A^a B^b C^c$, then match the powers of <span class="dM">M</span>, <span class="dL">L</span>, <span class="dT">T</span>.</li>
+        <li>Pendulum: $T = k\sqrt{l/g}$, no mass dependence.</li>
+        <li>Planck mass $\sqrt{hc/G}$; Planck length $\sqrt{hG/c^3}$; Planck time $\sqrt{hG/c^5}$.</li>
+      </ul>
+    </div>
+    <div class="box key"><b>Errors</b>
+      <ul>
+        <li>$Z = A \pm B$: $\Delta Z = \Delta A + \Delta B$.</li>
+        <li>$Z = \dfrac{A^pB^q}{C^r}$: $\dfrac{\Delta Z}{Z} = p\dfrac{\Delta A}{A} + q\dfrac{\Delta B}{B} + r\dfrac{\Delta C}{C}$</li>
+        <li>$\% $ error $= \dfrac{\Delta a}{a}\times 100$.</li>
+      </ul>
+    </div>
+    <div class="box key"><b>Significant figures</b>
+      <ul>
+        <li>× ÷: fewest <strong>significant figures</strong>.</li>
+        <li>+ −: fewest <strong>decimal places</strong>.</li>
+        <li>Exactly 5 to drop: round to the even digit.</li>
+      </ul>
+    </div>
+    <div class="box key"><b>Instruments</b>
+      <ul>
+        <li>Vernier LC $= 1\,\text{MSD} - 1\,\text{VSD} = \text{MSD}/n$.</li>
+        <li>Screw LC $=$ pitch / circular divisions.</li>
+        <li>True $=$ reading $-$ zero error (with its sign).</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 id="table"><span class="n">B</span>Dimensional formulas to know cold</h2>
+  <div class="two">
+    <table class="dims">
+      <tr><th>Quantity</th><th>Dimensions</th></tr>
+      <tr><td>Velocity</td><td>$[\L\T^{-1}]$</td></tr>
+      <tr><td>Acceleration, g</td><td>$[\L\T^{-2}]$</td></tr>
+      <tr><td>Force, weight</td><td>$[\M\L\T^{-2}]$</td></tr>
+      <tr><td>Momentum, impulse</td><td>$[\M\L\T^{-1}]$</td></tr>
+      <tr><td>Work, energy, torque</td><td>$[\M\L^2\T^{-2}]$</td></tr>
+      <tr><td>Power</td><td>$[\M\L^2\T^{-3}]$</td></tr>
+      <tr><td>Pressure, stress, Y, B, energy density</td><td>$[\M\L^{-1}\T^{-2}]$</td></tr>
+      <tr><td>Density</td><td>$[\M\L^{-3}]$</td></tr>
+      <tr><td>Frequency, ω, velocity gradient</td><td>$[\T^{-1}]$</td></tr>
+      <tr><td>Angular momentum, Planck's h</td><td>$[\M\L^2\T^{-1}]$</td></tr>
+      <tr><td>Moment of inertia</td><td>$[\M\L^2]$</td></tr>
+      <tr><td>Gravitational constant G</td><td>$[\M^{-1}\L^3\T^{-2}]$</td></tr>
+      <tr><td>Surface tension, spring constant</td><td>$[\M\T^{-2}]$</td></tr>
+      <tr><td>Coefficient of viscosity η</td><td>$[\M\L^{-1}\T^{-1}]$</td></tr>
+      <tr><td>Strain, angle, refractive index, μ (friction)</td><td>dimensionless</td></tr>
+    </table>
+    <table class="dims">
+      <tr><th>Quantity</th><th>Dimensions</th></tr>
+      <tr><td>Charge</td><td>$[\I\T]$</td></tr>
+      <tr><td>Potential, emf</td><td>$[\M\L^2\T^{-3}\I^{-1}]$</td></tr>
+      <tr><td>Resistance</td><td>$[\M\L^2\T^{-3}\I^{-2}]$</td></tr>
+      <tr><td>Capacitance</td><td>$[\M^{-1}\L^{-2}\T^4\I^2]$</td></tr>
+      <tr><td>Inductance</td><td>$[\M\L^2\T^{-2}\I^{-2}]$</td></tr>
+      <tr><td>Magnetic field B</td><td>$[\M\T^{-2}\I^{-1}]$</td></tr>
+      <tr><td>Magnetic flux</td><td>$[\M\L^2\T^{-2}\I^{-1}]$</td></tr>
+      <tr><td>Permittivity $\varepsilon_0$</td><td>$[\M^{-1}\L^{-3}\T^4\I^2]$</td></tr>
+      <tr><td>Permeability $\mu_0$</td><td>$[\M\L\T^{-2}\I^{-2}]$</td></tr>
+      <tr><td>Specific heat</td><td>$[\L^2\T^{-2}\K^{-1}]$</td></tr>
+      <tr><td>Latent heat</td><td>$[\L^2\T^{-2}]$</td></tr>
+      <tr><td>Gas constant R</td><td>$[\M\L^2\T^{-2}\K^{-1}\text{mol}^{-1}]$</td></tr>
+      <tr><td>Boltzmann constant k</td><td>$[\M\L^2\T^{-2}\K^{-1}]$</td></tr>
+      <tr><td>Thermal conductivity</td><td>$[\M\L\T^{-3}\K^{-1}]$</td></tr>
+      <tr><td>Stefan's constant σ</td><td>$[\M\T^{-3}\K^{-4}]$</td></tr>
+    </table>
+  </div>
+  <div class="box tip"><b>Combinations examiners love</b>
+    $RC$, $L/R$, $\sqrt{LC}$ are $[\T]$ · $1/\sqrt{\mu_0\varepsilon_0}$ and $E/B$ are $[\L\T^{-1}]$ · $\frac12\varepsilon_0E^2$ and $B^2/2\mu_0$ are energy density $[\M\L^{-1}\T^{-2}]$ · $hc/\lambda$ is energy · $\sqrt{T/\mu}$ is speed.
+  </div>
+  <div class="box tip"><b>Conversions</b>
+    1 dyne $=10^{-5}$ N · 1 erg $=10^{-7}$ J · 1 eV $=1.6\times10^{-19}$ J · 1 kWh $=3.6\times10^{6}$ J · 1 cal $=4.186$ J · 1 Å $=10^{-10}$ m · 1 fermi $=10^{-15}$ m · 1 AU $=1.496\times10^{11}$ m · 1 ly $=9.46\times10^{15}$ m · 1 parsec $=3.08\times10^{16}$ m · 1 u $=1.66\times10^{-27}$ kg · 1 atm $=1.013\times10^{5}$ Pa
+  </div>
+
+  <h2><span class="n">C</span>Be careful: the traps</h2>
+  <div class="box warn"><b>Units &amp; dimensions</b>
+    <ol>
+      <li><span class="c-warn">Same dimensions ≠ same quantity</span>: work vs torque, h vs angular momentum, pressure vs Young's modulus.</li>
+      <li><span class="c-warn">Dimensionless ≠ unitless</span>: radian and steradian have units but no dimensions.</li>
+      <li><span class="c-warn">Unit conversion with an offset</span> (°C → °F) cannot use $n \propto 1/u$. Kelvin and temperature differences can.</li>
+      <li>A <span class="c-warn">dimensionally correct</span> equation can still be wrong (missing ½, 2π, wrong sign).</li>
+      <li>Dimensional analysis <span class="c-warn">fails</span> for: pure numbers, trig/exp/log functions, sums of terms, more than 3 unknowns (in M, L, T), and quantities with equal dimensions.</li>
+      <li>In "find the dimensions of $a$, $b$" questions, first use <span class="c-warn">added terms</span> (like $b + t$), then the whole equation.</li>
+    </ol>
+  </div>
+  <div class="box warn"><b>Errors</b>
+    <ol>
+      <li><span class="c-warn">Subtraction does not subtract errors</span>: $\Delta(A - B) = \Delta A + \Delta B$.</li>
+      <li>Multiply by the <span class="c-warn">power</span>: $r^3$ means 3 × the % error in $r$. A square root halves it.</li>
+      <li>Constants ($\pi$, $4\pi^2$, ½) and exact counts carry <span class="c-warn">no error</span>.</li>
+      <li>If $n$ oscillations take time $t$ measured with resolution $\delta t$, the error in the period is $\delta t / n$.</li>
+      <li>The rule is first-order: <span class="c-warn">not valid for large errors</span>.</li>
+      <li>Percentage error in a <span class="c-warn">difference</span> of close values can be huge.</li>
+    </ol>
+  </div>
+  <div class="box warn"><b>Significant figures</b>
+    <ol>
+      <li><span class="c-warn">Leading zeros never count</span>: 0.00340 has 3.</li>
+      <li>Do not mix the rules: <span class="c-warn">decimal places</span> for + −, <span class="c-warn">significant figures</span> for × ÷.</li>
+      <li>Changing units must not change the count: write 2.0 kg as $2.0\times10^{3}$ g, not 2000 g.</li>
+      <li>Round <span class="c-warn">once</span>, at the end. Rounding at every step drifts the answer.</li>
+      <li>One significant figure in an input means one in the answer: $3\times10^{-5}$, not $3.0\times10^{-5}$.</li>
+    </ol>
+  </div>
+  <div class="box warn"><b>Instruments</b>
+    <ol>
+      <li><span class="c-warn">Subtract the zero error with its sign</span>: a negative zero error is <em>added</em>.</li>
+      <li>Convert to the <span class="c-warn">same unit</span> before combining (mm vs cm in NEET answers).</li>
+      <li>Check whether the question gives a pitch or a main-scale division, and how many divisions <em>coincide</em>.</li>
+      <li>Fine least count = <span class="c-warn">precise, not accurate</span>.</li>
+      <li>Screw gauge backlash: <span class="c-warn">turn in one direction</span>, using the ratchet.</li>
+    </ol>
+  </div>
+
+  <h2><span class="n">D</span>60-second check before the exam</h2>
+  <div class="box tip"><b>Can you, without notes…</b>
+    <ol>
+      <li>Convert 1 J into a system with new kg, m, s? (Answer for 2 kg, 4 m, 2 s: 1/8.)</li>
+      <li>Write the dimensions of G, h, η, surface tension, ε₀?</li>
+      <li>Find $[a]$ and $[b]$ in $x = at^2/(b+t)$? ($[\L\T^{-1}]$, $[\T]$)</li>
+      <li>Derive $T = k\sqrt{l/g}$ and say why dimensions can't give $2\pi$?</li>
+      <li>Find the % error in $\rho = m/(\frac43\pi r^3)$ given 1% in m and 1% in r? (4%)</li>
+      <li>Compute 9.99 − 0.0099 to the right figures? (9.98)</li>
+      <li>Read a screw gauge with a −0.004 cm zero error? (5 mm + 25 div × 0.01 mm → 0.529 cm)</li>
+    </ol>
+  </div>
+
+  <p class="muted" style="margin:40px 0">Full derivations: <a href="notes-units-dimensions.html">lecture notes</a> · Practise: <a href="./?chapter=units-dimensions&amp;view=practice">all questions</a></p>
+</main>
+</body>
+</html>
