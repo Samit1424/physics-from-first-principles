@@ -42,6 +42,10 @@ h1 { margin: 4px 0 2px; font-size: 30px; }
 .pill.mid { background: var(--mid-bg); color: var(--mid); }
 .pill.weak { background: var(--weak-bg); color: var(--weak); }
 .pill.none { background: var(--none-bg); color: var(--muted); }
+.pill.locked-pill { background: var(--none-bg); color: var(--muted); }
+.card.locked-q { display: flex; gap: 12px; align-items: center; border-style: dashed; }
+.card.locked-q p { margin: 2px 0 0; }
+.lock-icon { font-size: 22px; }
 
 .btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; font: inherit; font-weight: 600; cursor: pointer; }
 .btn.small { padding: 5px 11px; font-size: 13px; }

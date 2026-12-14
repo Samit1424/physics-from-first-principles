@@ -16,6 +16,12 @@ const ytLink = (c, t) => `https://www.youtube.com/watch?v=${encodeURIComponent(c
 // Videos are scheduled on YouTube; until `release` passes they are private, so links would 404.
 // Questions stay open from day one; only the video parts wait for the premiere.
 const isLive = c => !!c.video && (!c.release || Date.now() >= Date.parse(c.release));
+// Notes, handbook and questions for a concept open with its video, so students watch first.
+// A question spanning several concepts opens when the last of them premieres.
+const released = c => !c.release || Date.now() >= Date.parse(c.release);
+const unlockAt = q => Math.max(0, ...q.concepts.map(id => Date.parse(conceptById[id].release) || 0));
+const qOpen = q => Date.now() >= unlockAt(q);
+const lockedBtn = c => `<span class="pill locked-pill" title="Questions open when the video premieres">🔒 ${esc(premiere(c))}</span>`;
 const premiere = c => new Date(c.release).toLocaleString("en-IN", {
   timeZone: "Asia/Kolkata", weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit",
 }) + " IST";
@@ -111,7 +117,7 @@ function renderConcepts() {
           ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(c.video)}" title="${esc(c.name)}" allowfullscreen loading="lazy"></iframe>`
           : c.video ? `▶ Video premieres ${esc(premiere(c))}` : "Derivation video coming soon"}</div>
         <div class="card-foot"><span class="muted">JEE Adv ${count("JEE Advanced")} · NEET ${count("NEET")} · Practice ${count("Practice")}</span>
-          <button class="btn small" data-practice="${esc(c.id)}">Practise →</button></div>
+          ${released(c) ? `<button class="btn small" data-practice="${esc(c.id)}">Practise →</button>` : lockedBtn(c)}</div>
         <button class="link-btn copy" data-copy-link="${esc(c.id)}" title="${esc(conceptLink(c.id))}">Copy link for video description</button>
       </article>`;
     }).join("")}</div>`;
@@ -121,16 +127,31 @@ function renderConcepts() {
 function renderQuestions() {
   const src = $("#f-source").value, con = $("#f-concept").value, unsolved = $("#f-unsolved").checked;
   const attempts = loadAttempts();
-  const qs = DATA.questions.filter(q =>
+  const matching = DATA.questions.filter(q =>
     (src === "all" || q.exam === src) &&
     (con === "all" || q.concepts.includes(con)) &&
     (!unsolved || !attempts[q.id]?.some(a => a.ok)));
-  $("#f-count").textContent = `${qs.length} question${qs.length === 1 ? "" : "s"}`;
+  const qs = matching.filter(qOpen);
+  const locked = matching.filter(q => !qOpen(q));
+  $("#f-count").textContent = `${qs.length} question${qs.length === 1 ? "" : "s"}${locked.length ? ` · ${locked.length} locked` : ""}`;
   const list = $("#question-list");
-  list.innerHTML = qs.map((q, i) => questionCard(q, i + 1, attempts[q.id])).join("") ||
-    `<p class="muted">No questions match. Try another filter.</p>`;
+  list.innerHTML = (qs.map((q, i) => questionCard(q, i + 1, attempts[q.id])).join("") ||
+    (locked.length ? "" : `<p class="muted">No questions match. Try another filter.</p>`)) + lockedSummary(locked);
   renderMath(list);
   syncUrl();
+}
+
+// One line per premiere: how many questions it opens and which video to watch first.
+function lockedSummary(locked) {
+  const byTime = new Map();
+  locked.forEach(q => { const t = unlockAt(q); byTime.set(t, [...(byTime.get(t) || []), q]); });
+  return [...byTime].sort((a, b) => a[0] - b[0]).map(([t, qs]) => {
+    const vids = DATA.concepts.filter(c => Date.parse(c.release) === t && qs.some(q => q.concepts.includes(c.id)));
+    const when = premiere({ release: new Date(t).toISOString() });
+    return `<div class="card locked-q"><span class="lock-icon">🔒</span><div>
+      <b>${qs.length} question${qs.length === 1 ? "" : "s"} unlock ${esc(when)}</b>
+      <p class="muted">Watch ${vids.map(c => esc(c.name)).join(" and ")} first, then come back to practise.</p></div></div>`;
+  }).join("");
 }
 
 function questionCard(q, n, tries) {
@@ -207,7 +228,7 @@ function renderProgress() {
       <div class="pname">${esc(c.name)}<span class="muted">${s.tried}/${s.total} tried</span></div>
       <div class="bar"><div class="fill ${s.label.cls}" style="width:${s.score === null ? 0 : Math.round(s.score * 100)}%"></div></div>
       <span class="pill ${s.label.cls}">${s.score === null ? s.label.text : `${Math.round(s.score * 100)}% · ${s.label.text}`}</span>
-      <button class="btn small" data-practice="${esc(c.id)}">Practise</button>
+      ${released(c) ? `<button class="btn small" data-practice="${esc(c.id)}">Practise</button>` : lockedBtn(c)}
     </div>`).join("");
 }
 
@@ -255,6 +276,10 @@ async function boot() {
   $("#chapter-title").textContent = DATA.chapter.title;
   $("#chapter-sub").textContent = `Class ${DATA.chapter.class} · ${DATA.chapter.ncert}`;
   $("#f-concept").innerHTML += DATA.concepts.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("");
+
+  // An open tab picks up each premiere without a reload: redraw just after the next one.
+  const nextUnlock = Math.min(...DATA.concepts.map(c => Date.parse(c.release)).filter(t => t > Date.now()));
+  if (Number.isFinite(nextUnlock)) setTimeout(() => location.reload(), Math.min(nextUnlock - Date.now() + 2000, 2 ** 31 - 1));
 
   document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => show(t.dataset.view)));
   ["#f-source", "#f-concept", "#f-unsolved"].forEach(s => $(s).addEventListener("change", renderQuestions));
