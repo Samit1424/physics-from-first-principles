@@ -247,9 +247,6 @@ async function boot() {
   $("#chapter-title").textContent = DATA.chapter.title;
   $("#chapter-sub").textContent = `Class ${DATA.chapter.class} · ${DATA.chapter.ncert}`;
   $("#f-concept").innerHTML += DATA.concepts.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("");
-  $("#sources").innerHTML = `PYQs from ${DATA.sources.map(s =>
-    `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.dataset)}</a> (${esc(s.license)})`).join(", ")}.
-    Practice questions are original. Progress is saved only in this browser.`;
 
   document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => show(t.dataset.view)));
   ["#f-source", "#f-concept", "#f-unsolved"].forEach(s => $(s).addEventListener("change", renderQuestions));
