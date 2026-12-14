@@ -7,6 +7,7 @@ datasets-server, downloads their figures, and writes data/<chapter>.json.
 Usage:  python3 tools/build_chapter.py units-dimensions
 """
 import json, re, sys, time, urllib.request, urllib.parse
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -109,6 +110,12 @@ def check_video_fields(concepts, question_ids):
         cid = c["id"]
         if c.get("video") and not re.fullmatch(r"[\w-]{11}", c["video"]):
             sys.exit(f"{cid}: 'video' must be the 11-character YouTube id, not a URL")
+        if c.get("release"):
+            try:  # the site hides the video until this moment, so it must carry a time zone
+                if datetime.fromisoformat(c["release"]).tzinfo is None:
+                    raise ValueError
+            except ValueError:
+                sys.exit(f"{cid}: 'release' must be ISO 8601 with offset, e.g. 2026-12-15T18:00:00+05:30")
         stamps = [c.get("revise_at")] + list((c.get("solved_in_video") or {}).values())
         for t in filter(None, stamps):
             if not TIMESTAMP.match(t):

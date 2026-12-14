@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture notes · Units &amp; Measurement · Physics from First Principles</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/notes.css">
+  <script defer src="js/notes.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Physics from First Principles</div>
+  <h1>Units &amp; Measurement: Lecture notes</h1>
+  <p class="sub">Class 11 · Chapter 1 · JEE Main, JEE Advanced, NEET</p>
+  <nav class="tabs">
+    <a class="navlink" href="./?chapter=units-dimensions">Concepts &amp; practice</a>
+    <a class="navlink active" href="notes-units-dimensions.html">Lecture notes</a>
+    <a class="navlink" href="handbook-units-dimensions.html">Handbook</a>
+  </nav>
+</header>
+
+<main class="notes">
+  <button class="btn small print-btn">Print / save as PDF</button>
+  <p class="lead">Every formula here is <span class="c-def">derived</span>, then <span class="c-warn">broken</span>: where it fails is where the exam traps are.</p>
+  <div class="legend">Colour code (same as the videos):
+    <span class="dM">M mass</span><span class="dL">L length</span><span class="dT">T time</span><span class="dI">I current</span><span class="dK">K temperature</span>
+  </div>
+  <div class="legend">
+    <span class="c-def">■ Definition</span><span class="c-key">■ Key result</span><span class="c-eg">■ Worked example</span><span class="c-warn">■ Break it / careful</span><span class="c-tip">■ Exam tip</span>
+  </div>
+  <ol class="toc">
+    <li><a href="#units">Systems of units</a></li>
+    <li><a href="#dimformula">Dimensional formula</a></li>
+    <li><a href="#homogeneity">Principle of homogeneity</a></li>
+    <li><a href="#method">Deriving relations by dimensions</a></li>
+    <li><a href="#limits">Limits of dimensional analysis</a></li>
+    <li><a href="#errors">Errors and their propagation</a></li>
+    <li><a href="#sigfig">Significant figures</a></li>
+    <li><a href="#instruments">Vernier calipers &amp; screw gauge</a></li>
+  </ol>
+
+  <!-- 1 -->
+  <h2 id="units"><span class="n">1</span>Systems of units</h2>
+  <div class="box def"><b>Definition</b>
+    A measurement is a <span class="c-def">number × unit</span>: $Q = n\,u$. The quantity $Q$ does not change when you change the unit, so
+    $$n_1 u_1 = n_2 u_2 \quad\Rightarrow\quad n \propto \frac{1}{u}$$
+    A bigger unit gives a smaller number.
+  </div>
+  <p><span class="c-def">Fundamental (base) units</span> are chosen independently. SI has seven: metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd). Every other unit is <span class="c-def">derived</span> from these, e.g. newton = kg m s⁻².</p>
+
+  <h3>Deriving the conversion rule</h3>
+  <p>If $[Q] = [\M^a \L^b \T^c]$, the unit of $Q$ in any system is $u = M^a L^b T^c$ built from that system's base units. Put that into $n_1u_1 = n_2u_2$:</p>
+  <div class="box key"><b>Key result</b>
+    $$n_2 = n_1\left(\frac{M_1}{M_2}\right)^{a}\left(\frac{L_1}{L_2}\right)^{b}\left(\frac{T_1}{T_2}\right)^{c}$$
+  </div>
+  <div class="box eg"><b>Worked example</b>
+    New units: 1 new kg = 2 kg, 1 new m = 4 m, 1 new s = 2 s. How many new units is 1 J? Energy is $[\M\L^2\T^{-2}]$:
+    $$n_2 = 1\left(\tfrac{1}{2}\right)^{1}\left(\tfrac{1}{4}\right)^{2}\left(\tfrac{1}{2}\right)^{-2} = \tfrac12\cdot\tfrac1{16}\cdot 4 = \tfrac18$$
+  </div>
+  <div class="box warn"><b>Break it</b>
+    The rule assumes $n \propto 1/u$, i.e. that zero means zero in both systems. That fails for <span class="c-warn">°C → °F</span>: $F = \tfrac95 C + 32$ has an offset, so you cannot "multiply by a unit ratio". It works for <span class="c-key">kelvin</span> (absolute zero is a true zero) and for temperature <em>differences</em> in °C.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=0LYdzOTHsSA" data-release="2026-12-14T18:00:00+05:30">Video 1: Systems of units</a> · <a href="./?chapter=units-dimensions&amp;concept=units">Practise this concept</a></p>
+
+  <!-- 2 -->
+  <h2 id="dimformula"><span class="n">2</span>Dimensional formula</h2>
+  <div class="box def"><b>Definition</b>
+    The <span class="c-def">dimensional formula</span> of a quantity shows the powers of the base quantities in it: $[\M^a\L^b\T^c\I^d\K^e]$. The powers are its <span class="c-def">dimensions</span>.
+  </div>
+  <h3>Build it from the definition, never memorise blindly</h3>
+  <p>Velocity = length/time → $[\L\T^{-1}]$. Acceleration = velocity/time → $[\L\T^{-2}]$. Force = mass × acceleration → $[\M\L\T^{-2}]$. Work = force × distance → $[\M\L^2\T^{-2}]$. Power = work/time → $[\M\L^2\T^{-3}]$. Pressure = force/area → $[\M\L^{-1}\T^{-2}]$.</p>
+  <div class="box tip"><b>Exam tip: shortcuts through known formulas</b>
+    <ul>
+      <li>Any constant: rearrange its defining law. $G = Fr^2/m_1m_2 \Rightarrow [\M^{-1}\L^3\T^{-2}]$.</li>
+      <li>$h$ from $E = h\nu$: $[\M\L^2\T^{-1}]$. Electrical quantities via $q = It$, $V = W/q$, $R = V/I$.</li>
+      <li>Time combinations: $RC$, $L/R$, $\sqrt{LC}$ all have dimensions of $[\T]$. Speed: $1/\sqrt{\mu_0\varepsilon_0}$ and $E/B$ are $[\L\T^{-1}]$.</li>
+    </ul>
+  </div>
+  <div class="box warn"><b>Break it</b>
+    <span class="c-warn">Same dimensions ≠ same quantity.</span> Work and torque are both $[\M\L^2\T^{-2}]$, yet torque is not energy (torque × angle in radians gives work). Also: Planck's constant and angular momentum; pressure, stress and Young's modulus; frequency and angular velocity.
+    <br>And <span class="c-warn">dimensionless ≠ unitless</span>: angle has a unit (radian) but no dimensions.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=pQZpJ3xpR3I" data-release="2026-12-14T18:00:00+05:30">Video 2: Dimensional formula</a> · <a href="./?chapter=units-dimensions&amp;concept=dimformula">Practise this concept</a> · Full table in the <a href="handbook-units-dimensions.html#table">handbook</a></p>
+
+  <!-- 3 -->
+  <h2 id="homogeneity"><span class="n">3</span>Principle of homogeneity</h2>
+  <div class="box def"><b>Definition</b>
+    You can only add, subtract or equate <span class="c-def">like quantities</span>: you cannot add 5 m to 3 s. So every term in a correct physical equation has the <span class="c-def">same dimensions</span>.
+  </div>
+  <div class="box key"><b>Key consequences</b>
+    <ul>
+      <li>In $A + B = C$: $[A] = [B] = [C]$.</li>
+      <li>Arguments of $\sin$, $\cos$, $e^{x}$, $\log$ must be <span class="c-key">dimensionless</span>; so is the result.</li>
+    </ul>
+  </div>
+  <div class="box eg"><b>Worked example</b>
+    $x = \dfrac{a t^2}{b + t}$. Find $[a]$ and $[b]$.
+    <ol>
+      <li>$b$ is added to $t$, so $[b] = [\T]$.</li>
+      <li>Then $[x] = \dfrac{[a]\,\T^2}{\T}$, so $\L = [a]\,\T$ and $[a] = [\L\T^{-1}]$.</li>
+    </ol>
+    Same trick on van der Waals $\left(P + \frac{a}{V^2}\right)(V - b) = RT$: $[b] = [V] = [\L^3]$ and $[a] = [PV^2] = [\M\L^5\T^{-2}]$.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    $s = ut + at^2$ passes the dimension check, yet it is <span class="c-warn">wrong</span> (the ½ is missing).
+    <br><span class="c-key">Dimensionally wrong ⇒ certainly wrong.</span> <span class="c-warn">Dimensionally right ⇒ only possibly right.</span>
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=wcYugIOcE5M" data-release="2026-12-14T18:00:00+05:30">Video 3: Principle of homogeneity</a> · <a href="./?chapter=units-dimensions&amp;concept=homogeneity">Practise this concept</a></p>
+
+  <!-- 4 -->
+  <h2 id="method"><span class="n">4</span>Deriving relations by dimensions</h2>
+  <p>If you know <em>which</em> quantities a result depends on, dimensions can find <em>how</em>.</p>
+  <div class="box eg"><b>Worked example: period of a pendulum</b>
+    Guess $T = k\, m^a l^b g^c$. Dimensions: $[\T] = [\M]^a[\L]^b[\L\T^{-2}]^c$. Match each base dimension:
+    $$\begin{aligned} \M&:\ a = 0 \\ \L&:\ b + c = 0 \\ \T&:\ -2c = 1 \end{aligned}$$
+    So $c = -\tfrac12$, $b = \tfrac12$, $a = 0$:
+    $$T = k\sqrt{\frac{l}{g}}$$
+    The <span class="c-key">mass drops out</span>: the period does not depend on the mass of the bob.
+  </div>
+  <div class="box key"><b>Method</b>
+    <ol>
+      <li>Write $Q = k\,A^aB^bC^c$.</li>
+      <li>Substitute dimensional formulas.</li>
+      <li>Equate powers of <span class="dM">M</span>, <span class="dL">L</span>, <span class="dT">T</span>: three equations, three unknowns.</li>
+    </ol>
+  </div>
+  <div class="box eg"><b>JEE favourite: new base quantities</b>
+    Take $h$, $c$, $G$ as base quantities and find the unit of mass. Let $m = h^a c^b G^d$:
+    $$\begin{aligned} \M&:\ a - d = 1 \\ \L&:\ 2a + b + 3d = 0 \\ \T&:\ -a - b - 2d = 0 \end{aligned}$$
+    This gives $a = \tfrac12$, $b = \tfrac12$, $d = -\tfrac12$, so $m = \sqrt{hc/G}$ (the Planck mass).
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=RR-e-qwUuEI" data-release="2026-12-15T18:00:00+05:30">Video 4: Deriving relations</a> · <a href="./?chapter=units-dimensions&amp;concept=method">Practise this concept</a></p>
+
+  <!-- 5 -->
+  <h2 id="limits"><span class="n">5</span>Limits of dimensional analysis</h2>
+  <p>Dimensions gave $T = k\sqrt{l/g}$. The true answer for amplitude $\theta_0$ is</p>
+  $$T = 2\pi\sqrt{\frac{l}{g}}\left(1 + \frac{\theta_0^2}{16} + \dots\right)$$
+  <p>Both the $2\pi$ and the bracket are invisible to dimensions, because $\theta_0$ is dimensionless.</p>
+  <div class="box warn"><b>The five blind spots</b>
+    <ol>
+      <li><span class="c-warn">Pure numbers</span>: cannot find $k = 2\pi$ or a ½.</li>
+      <li><span class="c-warn">Dimensionless functions</span>: $\sin\theta$, $e^{x}$, $\log$, any $f(\theta_0)$.</li>
+      <li><span class="c-warn">Sums of terms</span>: cannot derive $s = ut + \tfrac12at^2$.</li>
+      <li><span class="c-warn">Too many unknowns</span>: in mechanics only three equations (M, L, T), so at most three unknown powers.</li>
+      <li><span class="c-warn">Same-dimension quantities</span>: cannot tell work from torque. Nor can it tell a scalar from a vector.</li>
+    </ol>
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=9HW4VQ0eY6o" data-release="2026-12-15T18:00:00+05:30">Video 5: Limits</a> · <a href="./?chapter=units-dimensions&amp;concept=limits">Practise this concept</a></p>
+
+  <!-- 6 -->
+  <h2 id="errors"><span class="n">6</span>Errors and their propagation</h2>
+  <div class="box def"><b>Definitions</b>
+    For readings $a_1, a_2, \dots, a_n$ with mean $\bar a$:
+    <ul>
+      <li><span class="c-def">Absolute error</span> $\Delta a_i = |a_i - \bar a|$; mean absolute error $\overline{\Delta a}$ is the mean of these.</li>
+      <li><span class="c-def">Relative error</span> $= \overline{\Delta a}/\bar a$; <span class="c-def">percentage error</span> $= 100 \times$ relative error.</li>
+      <li><span class="c-def">Accuracy</span>: how close to the true value. <span class="c-def">Precision</span>: how fine the resolution, and how close repeated readings are.</li>
+      <li><span class="c-def">Systematic errors</span> push every reading one way (zero error, bad calibration). <span class="c-def">Random errors</span> scatter both ways and shrink when you average.</li>
+    </ul>
+  </div>
+  <h3>Deriving the rule</h3>
+  <p>Let $Z = \dfrac{A^p B^q}{C^r}$. Take logs: $\ln Z = p\ln A + q\ln B - r\ln C$. Differentiate:</p>
+  $$\frac{dZ}{Z} = p\frac{dA}{A} + q\frac{dB}{B} - r\frac{dC}{C}$$
+  <p>The errors could have either sign, so for the <span class="c-key">maximum</span> error every term is taken as positive:</p>
+  <div class="box key"><b>Key results</b>
+    $$\frac{\Delta Z}{Z} = |p|\frac{\Delta A}{A} + |q|\frac{\Delta B}{B} + |r|\frac{\Delta C}{C}$$
+    <ul>
+      <li>$Z = A \pm B$: $\Delta Z = \Delta A + \Delta B$. <span class="c-key">Absolute</span> errors add, for subtraction too.</li>
+      <li>$Z = AB$ or $A/B$: <span class="c-key">relative</span> errors add.</li>
+      <li>$Z = A^n$: relative error × $|n|$.</li>
+    </ul>
+  </div>
+  <div class="box eg"><b>Worked example</b>
+    A cone's diameter and height are each measured to 1%. Then $V = \frac{\pi d^2 h}{12}$, so
+    $$\frac{\Delta V}{V} = 2(1\%) + 1\% = 3\%$$
+    Similarly $g = 4\pi^2 L/T^2$ gives $\dfrac{\Delta g}{g} = \dfrac{\Delta L}{L} + 2\dfrac{\Delta T}{T}$. The constants $4\pi^2$ carry no error.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    <ul>
+      <li>The rule is <span class="c-warn">first-order</span>, so it is only valid for small errors. A 10% error in $A$ gives $1.1^2 = 1.21$, a 21% error in $A^2$, not 20%.</li>
+      <li>Subtracting nearly equal numbers <span class="c-warn">blows up the relative error</span>. The absolute errors add while the result is small.</li>
+      <li>If one quantity appears in both numerator and denominator, e.g. $Z = \dfrac{A}{A+B}$, the errors partly cancel, so blindly adding gives too big an answer. Simplify first, or note that the question asks for the <em>maximum</em> error.</li>
+    </ul>
+  </div>
+  <div class="box tip"><b>Exam tip</b>
+    The <span class="c-tip">highest power dominates</span>: in $\rho = \dfrac{m}{\frac43\pi r^3}$, the radius contributes $3\times$ its error. Measure it most carefully.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=U3ekb8V4wVM" data-release="2026-12-16T18:00:00+05:30">Video 6: Propagation of errors</a> · <a href="./?chapter=units-dimensions&amp;concept=errors">Practise this concept</a></p>
+
+  <!-- 7 -->
+  <h2 id="sigfig"><span class="n">7</span>Significant figures</h2>
+  <div class="box def"><b>Counting rules</b>
+    <ul>
+      <li>All non-zero digits count. Zeros <em>between</em> them count: 2005 has 4.</li>
+      <li><span class="c-warn">Leading zeros never count</span>: 0.0042 has 2.</li>
+      <li>Trailing zeros <em>after a decimal point</em> count: 4.200 has 4.</li>
+      <li>Trailing zeros in a whole number are ambiguous: write $4.2\times10^{3}$ (2) or $4.200\times10^{3}$ (4).</li>
+      <li>The power of 10 never counts. Changing units does not change the count: 2.30 m = 230 cm = $2.30\times10^{-3}$ km, 3 each.</li>
+      <li>Exact numbers (the 2 in $2\pi r$, counted objects) have unlimited significant figures.</li>
+    </ul>
+  </div>
+  <h3>Why two different rules? Both come from error propagation</h3>
+  <div class="box key"><b>Key results</b>
+    <ul>
+      <li><span class="c-key">× and ÷</span>: <em>relative</em> errors add, so keep the <span class="c-key">fewest significant figures</span> of any input.</li>
+      <li><span class="c-key">+ and −</span>: <em>absolute</em> errors add, so keep the <span class="c-key">fewest decimal places</span> of any input.</li>
+    </ul>
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2020)</b>
+    $9.99\ \text{m} - 0.0099\ \text{m} = 9.9801\ \text{m}$. The fewest decimal places is 2, so the answer is <span class="c-eg">9.98 m</span>.
+  </div>
+  <div class="box tip"><b>Rounding</b>
+    Dropping a digit above 5: round up. Below 5: leave it. <span class="c-tip">Exactly 5</span>: make the previous digit even (2.745 → 2.74, 2.735 → 2.74). Round only the <em>final</em> answer, keeping one extra digit in between.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    The counting rules are a <span class="c-warn">shortcut</span> for error propagation. When an input has only <span class="c-warn">one</span> significant figure, so does the answer. In the JEE Advanced 2025 strip-volume question, $3\times10^{-5}$ is right and $3.0\times10^{-5}$ is wrong.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=kRsFPSmQTxo" data-release="2026-12-16T18:00:00+05:30">Video 7: Significant figures</a> · <a href="./?chapter=units-dimensions&amp;concept=sigfig">Practise this concept</a></p>
+
+  <!-- 8 -->
+  <h2 id="instruments"><span class="n">8</span>Vernier calipers &amp; screw gauge</h2>
+  <h3>Deriving the vernier least count</h3>
+  <p>$n$ vernier divisions (VSD) span $(n-1)$ main-scale divisions (MSD):</p>
+  $$n\,\text{VSD} = (n-1)\,\text{MSD} \;\Rightarrow\; 1\,\text{VSD} = \frac{n-1}{n}\,\text{MSD}$$
+  <div class="box key"><b>Key results</b>
+    $$\text{LC}_{\text{vernier}} = 1\,\text{MSD} - 1\,\text{VSD} = \frac{1\,\text{MSD}}{n}$$
+    Ten VSD on nine MSD of 1 mm: LC = 0.1 mm.
+    $$\text{LC}_{\text{screw}} = \frac{\text{pitch}}{\text{number of circular divisions}} \qquad\text{e.g. } \frac{0.5\ \text{mm}}{50} = 0.01\ \text{mm}$$
+    $$\text{Reading} = \text{MSR} + (\text{coinciding division}) \times \text{LC}$$
+    $$\text{True value} = \text{Reading} - (\text{zero error, with its sign})$$
+  </div>
+  <div class="box def"><b>Zero error</b>
+    With the jaws closed, the instrument should read zero.
+    <ul>
+      <li><span class="c-def">Positive zero error</span>: it reads above zero (vernier zero to the <em>right</em> of the main zero; circular zero <em>below</em> the reference line). Subtract it.</li>
+      <li><span class="c-def">Negative zero error</span>: it reads below zero. Subtracting a negative <em>adds</em> it.</li>
+    </ul>
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2018 idea)</b>
+    Screw gauge LC = 0.01 mm, zero error = −0.004 cm. Main scale 5 mm, circular division 25.
+    Reading = 5 + 25 × 0.01 = 5.25 mm = 0.525 cm. True value = 0.525 − (−0.004) = <span class="c-eg">0.529 cm</span>.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    A finer least count makes a reading <span class="c-warn">precise, not correct</span>. A screw gauge with an uncorrected zero error gives a precise wrong answer. Also watch for <span class="c-warn">backlash</span> in a screw gauge: always turn in one direction, using the ratchet.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=v5GY5BSm9V0" data-release="2026-12-17T18:00:00+05:30">Video 8: Vernier &amp; screw gauge</a> · <a href="./?chapter=units-dimensions&amp;concept=instruments">Practise this concept</a></p>
+
+  <p class="muted" style="margin:40px 0">Next: the <a href="handbook-units-dimensions.html">one-page handbook</a> with everything to remember and every trap to avoid.</p>
+</main>
+</body>
+</html>

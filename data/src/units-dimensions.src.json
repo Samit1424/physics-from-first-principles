@@ -10,7 +10,8 @@
       "id": "units",
       "name": "Systems of units",
       "blurb": "Fundamental vs derived units, changing the base units, converting between systems.",
-      "video": "",
+      "video": "0LYdzOTHsSA",
+      "release": "2026-12-14T18:00:00+05:30",
       "revise_at": "0:19",
       "revise_label": "the derivation of n₂ = n₁(u₁/u₂)",
       "solved_in_video": {}
@@ -19,7 +20,8 @@
       "id": "dimformula",
       "name": "Dimensional formula",
       "blurb": "Writing any physical quantity as powers of M, L, T, I and K.",
-      "video": "",
+      "video": "pQZpJ3xpR3I",
+      "release": "2026-12-14T18:00:00+05:30",
       "revise_at": "0:12",
       "revise_label": "building M, L, T from definitions",
       "solved_in_video": {}
@@ -28,7 +30,8 @@
       "id": "homogeneity",
       "name": "Principle of homogeneity",
       "blurb": "Every term in a physical equation has the same dimensions — use it to find dimensions of constants.",
-      "video": "",
+      "video": "wcYugIOcE5M",
+      "release": "2026-12-14T18:00:00+05:30",
       "revise_at": "0:30",
       "revise_label": "finding unknown dimensions",
       "solved_in_video": {}
@@ -37,7 +40,8 @@
       "id": "method",
       "name": "Deriving relations by dimensions",
       "blurb": "Build a formula (or a dimensionless group) from a list of quantities by matching powers.",
-      "video": "",
+      "video": "RR-e-qwUuEI",
+      "release": "2026-12-15T18:00:00+05:30",
       "revise_at": "0:09",
       "revise_label": "the pendulum derivation",
       "solved_in_video": {}
@@ -46,7 +50,8 @@
       "id": "limits",
       "name": "Limits of dimensional analysis",
       "blurb": "What dimensions can NOT tell you: numerical constants, dimensionless functions, sums of terms.",
-      "video": "",
+      "video": "9HW4VQ0eY6o",
+      "release": "2026-12-15T18:00:00+05:30",
       "revise_at": "0:44",
       "revise_label": "what dimensions can't tell you",
       "solved_in_video": {}
@@ -55,7 +60,8 @@
       "id": "errors",
       "name": "Propagation of errors",
       "blurb": "Absolute, relative and percentage errors; how they combine in sums, products and powers.",
-      "video": "",
+      "video": "U3ekb8V4wVM",
+      "release": "2026-12-16T18:00:00+05:30",
       "revise_at": "0:09",
       "revise_label": "deriving ΔZ/Z = pΔA/A + …",
       "solved_in_video": {
@@ -68,7 +74,8 @@
       "id": "sigfig",
       "name": "Significant figures",
       "blurb": "Counting significant figures and rounding results of calculations correctly.",
-      "video": "",
+      "video": "kRsFPSmQTxo",
+      "release": "2026-12-16T18:00:00+05:30",
       "revise_at": "0:11",
       "revise_label": "why the two rules differ",
       "solved_in_video": {
@@ -80,7 +87,8 @@
       "id": "instruments",
       "name": "Vernier calipers & screw gauge",
       "blurb": "Least count, zero error and reading the instruments.",
-      "video": "",
+      "video": "v5GY5BSm9V0",
+      "release": "2026-12-17T18:00:00+05:30",
       "revise_at": "0:19",
       "revise_label": "deriving the least count",
       "solved_in_video": {

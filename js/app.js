@@ -13,6 +13,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const toSeconds = t => t.split(":").reduce((acc, part) => acc * 60 + Number(part), 0);
 const ytLink = (c, t) => `https://www.youtube.com/watch?v=${encodeURIComponent(c.video)}${t ? `&t=${toSeconds(t)}s` : ""}`;
 
+// Videos are scheduled on YouTube; until `release` passes they are private, so links would 404.
+// Questions stay open from day one; only the video parts wait for the premiere.
+const isLive = c => !!c.video && (!c.release || Date.now() >= Date.parse(c.release));
+const premiere = c => new Date(c.release).toLocaleString("en-IN", {
+  timeZone: "Asia/Kolkata", weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit",
+}) + " IST";
+
 // Link that opens this site on one concept's questions (for YouTube descriptions).
 function conceptLink(conceptId) {
   const u = new URL(location.pathname, location.origin);
@@ -34,7 +41,7 @@ function syncUrl() {
 
 // Where a question is worked through in a video, if anywhere.
 function solvedInVideo(qid) {
-  const c = DATA.concepts.find(c => c.video && c.solved_in_video?.[qid]);
+  const c = DATA.concepts.find(c => isLive(c) && c.solved_in_video?.[qid]);
   return c ? { c, t: c.solved_in_video[qid] } : null;
 }
 
@@ -100,9 +107,9 @@ function renderConcepts() {
       return `<article class="card concept">
         <div class="card-head"><h3>${esc(c.name)}</h3><span class="pill ${s.label.cls}">${s.label.text}</span></div>
         <p>${esc(c.blurb)}</p>
-        <div class="video ${c.video ? "" : "empty"}">${c.video
+        <div class="video ${isLive(c) ? "" : "empty"}">${isLive(c)
           ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(c.video)}" title="${esc(c.name)}" allowfullscreen loading="lazy"></iframe>`
-          : "Derivation video coming soon"}</div>
+          : c.video ? `▶ Video premieres ${esc(premiere(c))}` : "Derivation video coming soon"}</div>
         <div class="card-foot"><span class="muted">JEE Adv ${count("JEE Advanced")} · NEET ${count("NEET")} · Practice ${count("Practice")}</span>
           <button class="btn small" data-practice="${esc(c.id)}">Practise →</button></div>
         <button class="link-btn copy" data-copy-link="${esc(c.id)}" title="${esc(conceptLink(c.id))}">Copy link for video description</button>
@@ -174,6 +181,7 @@ function checkQuestion(card) {
 // One concept to revise: jump to the exact moment in its video when we have one.
 function reviseLine(c) {
   const watch = !c.video ? ""
+    : !isLive(c) ? `<i class="muted">Video premieres ${esc(premiere(c))}</i>`
     : c.revise_at
       ? `<a href="${esc(ytLink(c, c.revise_at))}" target="_blank" rel="noopener">▶ Watch at ${esc(c.revise_at)}${c.revise_label ? `: ${esc(c.revise_label)}` : ""}</a>`
       : `<a href="${esc(ytLink(c))}" target="_blank" rel="noopener">▶ Watch the derivation</a>`;
