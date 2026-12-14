@@ -1,0 +1,476 @@
+{
+  "chapter": {
+    "id": "units-dimensions",
+    "class": 11,
+    "title": "Units, Dimensions & Measurement",
+    "ncert": "Class 11 Physics, Chapter 1 (Units and Measurement)"
+  },
+  "concepts": [
+    {
+      "id": "units",
+      "name": "Systems of units",
+      "blurb": "Fundamental vs derived units, changing the base units, converting between systems.",
+      "video": "",
+      "revise_at": "0:19",
+      "revise_label": "the derivation of n₂ = n₁(u₁/u₂)",
+      "solved_in_video": {}
+    },
+    {
+      "id": "dimformula",
+      "name": "Dimensional formula",
+      "blurb": "Writing any physical quantity as powers of M, L, T, I and K.",
+      "video": "",
+      "revise_at": "0:12",
+      "revise_label": "building M, L, T from definitions",
+      "solved_in_video": {}
+    },
+    {
+      "id": "homogeneity",
+      "name": "Principle of homogeneity",
+      "blurb": "Every term in a physical equation has the same dimensions — use it to find dimensions of constants.",
+      "video": "",
+      "revise_at": "0:30",
+      "revise_label": "finding unknown dimensions",
+      "solved_in_video": {}
+    },
+    {
+      "id": "method",
+      "name": "Deriving relations by dimensions",
+      "blurb": "Build a formula (or a dimensionless group) from a list of quantities by matching powers.",
+      "video": "",
+      "revise_at": "0:09",
+      "revise_label": "the pendulum derivation",
+      "solved_in_video": {}
+    },
+    {
+      "id": "limits",
+      "name": "Limits of dimensional analysis",
+      "blurb": "What dimensions can NOT tell you: numerical constants, dimensionless functions, sums of terms.",
+      "video": "",
+      "revise_at": "0:44",
+      "revise_label": "what dimensions can't tell you",
+      "solved_in_video": {}
+    },
+    {
+      "id": "errors",
+      "name": "Propagation of errors",
+      "blurb": "Absolute, relative and percentage errors; how they combine in sums, products and powers.",
+      "video": "",
+      "revise_at": "0:09",
+      "revise_label": "deriving ΔZ/Z = pΔA/A + …",
+      "solved_in_video": {
+        "2024_P2_Physics_Q08": "0:45",
+        "2018_P1_Physics_Q17": "1:30",
+        "2018_P1_Physics_Q18": "1:30"
+      }
+    },
+    {
+      "id": "sigfig",
+      "name": "Significant figures",
+      "blurb": "Counting significant figures and rounding results of calculations correctly.",
+      "video": "",
+      "revise_at": "0:11",
+      "revise_label": "why the two rules differ",
+      "solved_in_video": {
+        "NEET_2020_Q176": "0:27",
+        "2025_P1_Physics_Q06": "1:03"
+      }
+    },
+    {
+      "id": "instruments",
+      "name": "Vernier calipers & screw gauge",
+      "blurb": "Least count, zero error and reading the instruments.",
+      "video": "",
+      "revise_at": "0:19",
+      "revise_label": "deriving the least count",
+      "solved_in_video": {
+        "NEET_2018_Q37": "0:42"
+      }
+    }
+  ],
+  "pyq_jee_advanced": {
+    "dataset": "propar2750/jee-advanced",
+    "license": "MIT",
+    "tags": {
+      "2017_P2_Physics_Q07": [
+        "errors"
+      ],
+      "2018_P1_Physics_Q15": [
+        "dimformula"
+      ],
+      "2018_P1_Physics_Q16": [
+        "dimformula"
+      ],
+      "2018_P1_Physics_Q17": [
+        "errors"
+      ],
+      "2018_P1_Physics_Q18": [
+        "errors"
+      ],
+      "2018_P2_Physics_Q11": [
+        "instruments"
+      ],
+      "2019_P1_Physics_Q03": [
+        "homogeneity"
+      ],
+      "2019_P1_Physics_Q11": [
+        "units",
+        "dimformula"
+      ],
+      "2019_P2_Physics_Q14": [
+        "errors",
+        "instruments"
+      ],
+      "2020_P1_Physics_Q09": [
+        "units"
+      ],
+      "2020_P2_Physics_Q15": [
+        "errors"
+      ],
+      "2021_P1_Physics_Q01": [
+        "instruments"
+      ],
+      "2021_P2_Physics_Q04": [
+        "dimformula"
+      ],
+      "2022_P2_Physics_Q04": [
+        "method"
+      ],
+      "2023_P1_Physics_Q10": [
+        "errors"
+      ],
+      "2024_P1_Physics_Q01": [
+        "method"
+      ],
+      "2024_P2_Physics_Q08": [
+        "errors"
+      ],
+      "2025_P1_Physics_Q04": [
+        "instruments"
+      ],
+      "2025_P1_Physics_Q06": [
+        "sigfig"
+      ],
+      "2025_P2_Physics_Q01": [
+        "dimformula"
+      ],
+      "2026_P2_Physics_Q10": [
+        "instruments"
+      ],
+      "2026_P2_Physics_Q11": [
+        "errors"
+      ],
+      "2026_P2_Physics_Q14": [
+        "units"
+      ]
+    }
+  },
+  "pyq_neet": {
+    "dataset": "dipikakhullar/neet",
+    "file": "en_huggingface_upload.json",
+    "license": "MIT",
+    "note": "Keys are '<year>_Q<question number>'. Answers checked by hand. NEET 2016 Q15 left out: its options are garbled in the dataset.",
+    "tags": {
+      "2017_Q11": [
+        "method"
+      ],
+      "2018_Q37": [
+        "instruments"
+      ],
+      "2019_Q6": [
+        "units"
+      ],
+      "2019_Q44": [
+        "errors"
+      ],
+      "2020_Q146": [
+        "instruments"
+      ],
+      "2020_Q167": [
+        "dimformula"
+      ],
+      "2020_Q176": [
+        "sigfig"
+      ],
+      "2021_Q14": [
+        "dimformula"
+      ],
+      "2021_Q18": [
+        "instruments"
+      ],
+      "2021_Q28": [
+        "units"
+      ],
+      "2023_Q11": [
+        "errors"
+      ],
+      "2023_Q31": [
+        "errors"
+      ],
+      "2024_Q13": [
+        "errors"
+      ],
+      "2024_Q27": [
+        "instruments"
+      ],
+      "2024_Q40": [
+        "homogeneity"
+      ]
+    }
+  },
+  "practice": [
+    {
+      "id": "PR-UD-01",
+      "type": "single_correct",
+      "concepts": [
+        "limits"
+      ],
+      "question": "The period $T$ of a pendulum may depend on its length $l$, on $g$ and on the angular amplitude $\\theta_0$. What can dimensional analysis ALONE tell us?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$T = k\\sqrt{l/g}$ with $k$ a pure number independent of $\\theta_0$"
+        },
+        {
+          "label": "B",
+          "text": "$T = \\sqrt{l/g}\\,f(\\theta_0)$, where the function $f$ cannot be found by dimensions"
+        },
+        {
+          "label": "C",
+          "text": "$T = k\\,\\theta_0\\sqrt{l/g}$"
+        },
+        {
+          "label": "D",
+          "text": "$T$ cannot depend on $\\theta_0$ at all"
+        }
+      ],
+      "answer": {
+        "kind": "option",
+        "value": [
+          "B"
+        ]
+      },
+      "solution": "$\\theta_0$ is dimensionless, so any function of it is allowed. Dimensions fix only $\\sqrt{l/g}$. (For large amplitudes $f(\\theta_0) = 2\\pi(1 + \\theta_0^2/16 + \\dots)$.)"
+    },
+    {
+      "id": "PR-UD-02",
+      "type": "numerical",
+      "concepts": [
+        "method"
+      ],
+      "question": "The speed $v$ of ripples on water depends on surface tension $\\sigma$, density $\\rho$ and wavelength $\\lambda$ as $v \\propto \\sigma^a \\rho^b \\lambda^c$. Find $a + b + c$.",
+      "answer": {
+        "kind": "number",
+        "value": -0.5
+      },
+      "solution": "$[\\sigma] = MT^{-2}$. M: $a + b = 0$; L: $-3b + c = 1$; T: $-2a = -1$. So $a = \\tfrac12$, $b = -\\tfrac12$, $c = -\\tfrac12$ and $a+b+c = -0.5$."
+    },
+    {
+      "id": "PR-UD-03",
+      "type": "numerical",
+      "concepts": [
+        "units"
+      ],
+      "question": "In a new system the unit of mass is $2\\,\\mathrm{kg}$, of length $4\\,\\mathrm{m}$ and of time $2\\,\\mathrm{s}$. How many new units of energy make $1\\,\\mathrm{J}$?",
+      "answer": {
+        "kind": "number",
+        "value": 0.125
+      },
+      "solution": "New unit of energy $= 2 \\times 4^2 / 2^2 = 8\\,\\mathrm{J}$, so $1\\,\\mathrm{J} = 1/8 = 0.125$ new units."
+    },
+    {
+      "id": "PR-UD-04",
+      "type": "single_correct",
+      "concepts": [
+        "homogeneity"
+      ],
+      "question": "The displacement of a particle is $x = \\dfrac{a t^2}{b + t}$. The dimensions of $a$ and $b$ are",
+      "options": [
+        {
+          "label": "A",
+          "text": "$[a] = LT^{-2}$, $[b] = T$"
+        },
+        {
+          "label": "B",
+          "text": "$[a] = LT^{-1}$, $[b] = T$"
+        },
+        {
+          "label": "C",
+          "text": "$[a] = LT^{-1}$, $[b] = T^{-1}$"
+        },
+        {
+          "label": "D",
+          "text": "$[a] = L$, $[b] = T^{2}$"
+        }
+      ],
+      "answer": {
+        "kind": "option",
+        "value": [
+          "B"
+        ]
+      },
+      "solution": "$b$ is added to $t$, so $[b] = T$. Then $L = [a]T^2/T$, giving $[a] = LT^{-1}$."
+    },
+    {
+      "id": "PR-UD-05",
+      "type": "numerical",
+      "concepts": [
+        "errors"
+      ],
+      "question": "$g$ is found from $T = 2\\pi\\sqrt{l/g}$. The length is $l = 100.0 \\pm 0.1\\,\\mathrm{cm}$ and the time for 20 oscillations is $40 \\pm 1\\,\\mathrm{s}$. The maximum percentage error in $g$ is",
+      "answer": {
+        "kind": "range",
+        "min": 5.0,
+        "max": 5.2
+      },
+      "solution": "$\\Delta g/g = \\Delta l/l + 2\\Delta T/T = 0.1\\% + 2 \\times (1/40) \\times 100\\% = 5.1\\%$."
+    },
+    {
+      "id": "PR-UD-06",
+      "type": "single_correct",
+      "concepts": [
+        "sigfig"
+      ],
+      "question": "Evaluate $(2.5 \\times 3.20) + 1.234$ with the correct number of significant figures.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$9.234$"
+        },
+        {
+          "label": "B",
+          "text": "$9.23$"
+        },
+        {
+          "label": "C",
+          "text": "$9.2$"
+        },
+        {
+          "label": "D",
+          "text": "$9$"
+        }
+      ],
+      "answer": {
+        "kind": "option",
+        "value": [
+          "C"
+        ]
+      },
+      "solution": "$2.5 \\times 3.20 = 8.0$ (2 significant figures). $8.0 + 1.234 = 9.234$, rounded to the least decimal place (one) gives $9.2$."
+    },
+    {
+      "id": "PR-UD-07",
+      "type": "numerical",
+      "concepts": [
+        "instruments"
+      ],
+      "question": "A screw gauge has pitch $1\\,\\mathrm{mm}$ and 100 circular divisions. Its zero error is $+0.03\\,\\mathrm{mm}$. For a wire the main scale reads $2\\,\\mathrm{mm}$ and the circular scale reads 47. The diameter (in mm) is",
+      "answer": {
+        "kind": "number",
+        "value": 2.44
+      },
+      "solution": "Least count $= 0.01\\,\\mathrm{mm}$. Observed $= 2 + 47 \\times 0.01 = 2.47\\,\\mathrm{mm}$. Correct $= 2.47 - 0.03 = 2.44\\,\\mathrm{mm}$."
+    },
+    {
+      "id": "PR-UD-08",
+      "type": "multi_correct",
+      "concepts": [
+        "dimformula"
+      ],
+      "question": "Which pair(s) have the same dimensions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Torque and work"
+        },
+        {
+          "label": "B",
+          "text": "Impulse and force"
+        },
+        {
+          "label": "C",
+          "text": "Planck's constant and angular momentum"
+        },
+        {
+          "label": "D",
+          "text": "Stress and strain"
+        }
+      ],
+      "answer": {
+        "kind": "option",
+        "value": [
+          "A",
+          "C"
+        ]
+      },
+      "solution": "Torque and work: $ML^2T^{-2}$. $h$ and $L$: $ML^2T^{-1}$. Impulse is $MLT^{-1}$ but force is $MLT^{-2}$; strain is dimensionless."
+    },
+    {
+      "id": "PR-UD-09",
+      "type": "single_correct",
+      "concepts": [
+        "limits",
+        "homogeneity"
+      ],
+      "question": "Which WRONG formula would still pass a dimensional check?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$s = ut + at^2$"
+        },
+        {
+          "label": "B",
+          "text": "$v = u + at^2$"
+        },
+        {
+          "label": "C",
+          "text": "$s = ut^2$"
+        },
+        {
+          "label": "D",
+          "text": "$v^2 = u + 2as$"
+        }
+      ],
+      "answer": {
+        "kind": "option",
+        "value": [
+          "A"
+        ]
+      },
+      "solution": "Every term in (A) has dimension $L$, but the factor $\\tfrac12$ is missing. Dimensions cannot detect pure-number errors."
+    },
+    {
+      "id": "PR-UD-10",
+      "type": "single_correct",
+      "concepts": [
+        "method"
+      ],
+      "question": "The Planck length is built from $h$, $c$ and $G$. It is proportional to",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\sqrt{hc/G}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{hG/c^3}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{hG/c^5}$"
+        },
+        {
+          "label": "D",
+          "text": "$hG/c^2$"
+        }
+      ],
+      "answer": {
+        "kind": "option",
+        "value": [
+          "B"
+        ]
+      },
+      "solution": "$l \\propto h^a c^b G^c$. M: $a - c = 0$; L: $2a + b + 3c = 1$; T: $-a - b - 2c = 0$. So $a = c = \\tfrac12$, $b = -\\tfrac32$: $l \\propto \\sqrt{hG/c^3}$."
+    }
+  ]
+}
