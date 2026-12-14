@@ -1,0 +1,1815 @@
+{
+ "chapter": {
+  "id": "units-dimensions",
+  "class": 11,
+  "title": "Units, Dimensions & Measurement",
+  "ncert": "Class 11 Physics, Chapter 1 (Units and Measurement)"
+ },
+ "concepts": [
+  {
+   "id": "units",
+   "name": "Systems of units",
+   "blurb": "Fundamental vs derived units, changing the base units, converting between systems.",
+   "video": "",
+   "revise_at": "0:19",
+   "revise_label": "the derivation of n₂ = n₁(u₁/u₂)",
+   "solved_in_video": {}
+  },
+  {
+   "id": "dimformula",
+   "name": "Dimensional formula",
+   "blurb": "Writing any physical quantity as powers of M, L, T, I and K.",
+   "video": "",
+   "revise_at": "0:12",
+   "revise_label": "building M, L, T from definitions",
+   "solved_in_video": {}
+  },
+  {
+   "id": "homogeneity",
+   "name": "Principle of homogeneity",
+   "blurb": "Every term in a physical equation has the same dimensions — use it to find dimensions of constants.",
+   "video": "",
+   "revise_at": "0:30",
+   "revise_label": "finding unknown dimensions",
+   "solved_in_video": {}
+  },
+  {
+   "id": "method",
+   "name": "Deriving relations by dimensions",
+   "blurb": "Build a formula (or a dimensionless group) from a list of quantities by matching powers.",
+   "video": "",
+   "revise_at": "0:09",
+   "revise_label": "the pendulum derivation",
+   "solved_in_video": {}
+  },
+  {
+   "id": "limits",
+   "name": "Limits of dimensional analysis",
+   "blurb": "What dimensions can NOT tell you: numerical constants, dimensionless functions, sums of terms.",
+   "video": "",
+   "revise_at": "0:44",
+   "revise_label": "what dimensions can't tell you",
+   "solved_in_video": {}
+  },
+  {
+   "id": "errors",
+   "name": "Propagation of errors",
+   "blurb": "Absolute, relative and percentage errors; how they combine in sums, products and powers.",
+   "video": "",
+   "revise_at": "0:09",
+   "revise_label": "deriving ΔZ/Z = pΔA/A + …",
+   "solved_in_video": {
+    "2024_P2_Physics_Q08": "0:45",
+    "2018_P1_Physics_Q17": "1:30",
+    "2018_P1_Physics_Q18": "1:30"
+   }
+  },
+  {
+   "id": "sigfig",
+   "name": "Significant figures",
+   "blurb": "Counting significant figures and rounding results of calculations correctly.",
+   "video": "",
+   "revise_at": "0:11",
+   "revise_label": "why the two rules differ",
+   "solved_in_video": {
+    "NEET_2020_Q176": "0:27",
+    "2025_P1_Physics_Q06": "1:03"
+   }
+  },
+  {
+   "id": "instruments",
+   "name": "Vernier calipers & screw gauge",
+   "blurb": "Least count, zero error and reading the instruments.",
+   "video": "",
+   "revise_at": "0:19",
+   "revise_label": "deriving the least count",
+   "solved_in_video": {
+    "NEET_2018_Q37": "0:42"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "2026_P2_Physics_Q10",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2026,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "Two thin wires, Wire-1 of diameter $0.650\\ \\mathrm{mm}$ and Wire-2 of unknown diameter $d$ are given. To obtain the value of $d$, the diameters of the two wires are measured with a screw gauge. The screw gauge has a pitch of $0.5\\ \\mathrm{mm}$ and there are 100 divisions on the circular scale (CS). The smallest division on the linear scale (LS) is $0.5\\ \\mathrm{mm}$. The table shows the readings of LS and CS for the measurements. The value of $d$ (in $\\mu\\mathrm{m}$) is:\n\n$$\n\\begin{array}{|c|c|c|}\n\\hline\n& \\text{Readings} & \\\\\n\\hline\n& \\text{LS (mm)} & \\text{CS} \\\\\n\\hline\n\\text{Wire-1} & 0.5 & 42 \\\\\n\\hline\n\\text{Wire-2} & 1.5 & 95 \\\\\n\\hline\n\\end{array}\n$$",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 1915
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2026_P2_Physics_Q11",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2026,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "errors"
+   ],
+   "question": "In a single slit diffraction experiment, a slit of width $(0.016 \\pm 0.002)\\ \\mathrm{mm}$ is used to measure the wavelength of a monochromatic light source. In the diffraction pattern, the angular distance between the central maximum and first minimum is measured to be $(2^\\circ \\pm 40')$. The value of the fractional error in the measurement of wavelength is:\n[Given: $\\sin(2^\\circ) = 0.035$]",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "range",
+    "min": 0.43,
+    "max": 0.5
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2026_P2_Physics_Q14",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2026,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "units"
+   ],
+   "question": "In a new system of units, the units of mass, length, time and current are $5\\ \\mathrm{kg}$, $5\\ \\mathrm{m}$, $5\\ \\mathrm{s}$ and $5\\ \\mathrm{A}$, respectively. If $\\mu_0$ and $\\epsilon_0$ are the permeability and permittivity of free space, respectively, then in this new system of units, the magnitude of one SI unit of $\\sqrt{\\mu_0/\\epsilon_0}$, is:",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 25
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2025_P1_Physics_Q04",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2025,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "Figure 1 shows the configuration of main scale and Vernier scale before measurement. Fig. 2 shows the configuration corresponding to the measurement of diameter $D$ of a tube. The measured value of $D$ is:",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.12 \\ \\mathrm{cm}$"
+    },
+    {
+     "label": "B",
+     "text": "$0.11 \\ \\mathrm{cm}$"
+    },
+    {
+     "label": "C",
+     "text": "$0.13 \\ \\mathrm{cm}$"
+    },
+    {
+     "label": "D",
+     "text": "$0.14 \\ \\mathrm{cm}$"
+    }
+   ],
+   "images": [
+    "img/units-dimensions/2025_P1_Physics_Q04_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2025_P1_Physics_Q06",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2025,
+   "paper": 1,
+   "type": "multi_correct",
+   "concepts": [
+    "sigfig"
+   ],
+   "question": "Length, breadth and thickness of a strip having a uniform cross section are measured to be $10.5$ cm, $0.05$ mm, and $6.0$ $\\mu$m, respectively. Which of the following option(s) give(s) the volume of the strip in cm$^3$ with correct significant figures:",
+   "options": [
+    {
+     "label": "A",
+     "text": "$3.2 \\times 10^{-5}$"
+    },
+    {
+     "label": "B",
+     "text": "$32.0 \\times 10^{-6}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.0 \\times 10^{-5}$"
+    },
+    {
+     "label": "D",
+     "text": "$3 \\times 10^{-5}$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "D"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2025_P2_Physics_Q01",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2025,
+   "paper": 2,
+   "type": "single_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "A temperature difference can generate e.m.f. in some materials. Let $S$ be the e.m.f. produced per unit temperature difference between the ends of a wire, $\\sigma$ the electrical conductivity and $\\kappa$ the thermal conductivity of the material of the wire. Taking $M, L, T, I$ and $K$ as dimensions of mass, length, time, current and temperature, respectively, the dimensional formula of the quantity $Z = \\frac{S^2 \\sigma}{\\kappa}$ is:",
+   "options": [
+    {
+     "label": "A",
+     "text": "$[M^0 L^0 T^0 I^0 K^0]$"
+    },
+    {
+     "label": "B",
+     "text": "$[M^0 L^0 T^0 I^0 K^{-1}]$"
+    },
+    {
+     "label": "C",
+     "text": "$[M^1 L^2 T^{-2} I^{-1} K^{-1}]$"
+    },
+    {
+     "label": "D",
+     "text": "$[M^1 L^2 T^{-4} I^{-1} K^{-1}]$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2024_P1_Physics_Q01",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2024,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "method"
+   ],
+   "question": "A dimensionless quantity is constructed in terms of electronic charge $e$, permittivity of free space $\\varepsilon_0$, Planck’s constant $h$, and speed of light $c$. If the dimensionless quantity is written as $e^{\\alpha} \\varepsilon_0^{\\beta} h^{\\gamma} c^{\\delta}$ and $n$ is a non-zero integer, then $(\\alpha, \\beta, \\gamma, \\delta)$ is given by",
+   "options": [
+    {
+     "label": "A",
+     "text": "$(2n, -n, -n, -n)$"
+    },
+    {
+     "label": "B",
+     "text": "$(n, -n, -2n, -n)$"
+    },
+    {
+     "label": "C",
+     "text": "$(n, -n, -n, -2n)$"
+    },
+    {
+     "label": "D",
+     "text": "$(2n, -n, -2n, -2n)$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2024_P2_Physics_Q08",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2024,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "errors"
+   ],
+   "question": "The dimensions of a cone are measured using a scale with a least count of $2\\ \\mathrm{mm}$. The diameter of the base and the height are both measured to be $20.0\\ \\mathrm{cm}$. The maximum percentage error in the determination of the volume is ______.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 3
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2023_P1_Physics_Q10",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2023,
+   "paper": 1,
+   "type": "numerical",
+   "concepts": [
+    "errors"
+   ],
+   "question": "In an experiment for determination of the focal length of a thin convex lens, the distance of the object from the lens is $10 \\pm 0.1\\ \\mathrm{cm}$ and the distance of its real image from the lens is $20 \\pm 0.2\\ \\mathrm{cm}$. The error in the determination of focal length of the lens is $n\\ \\%$. The value of $n$ is ________.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 1
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2022_P2_Physics_Q04",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2022,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "method"
+   ],
+   "question": "In a particular system of units, a physical quantity can be expressed in terms of the electric charge $e$, electron mass $m_e$, Planck's constant $h$, and Coulomb's constant $k = \\frac{1}{4\\pi\\epsilon_0}$, where $\\epsilon_0$ is the permittivity of vacuum. In terms of these physical constants, the dimension of the magnetic field is $[B] = [e]^\\alpha [m_e]^\\beta [h]^\\gamma [k]^\\delta$. The value of $\\alpha + \\beta + \\gamma + \\delta$ is ______.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 4
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2021_P1_Physics_Q01",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2021,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "The smallest division on the main scale of a Vernier calipers is $0.1\\ \\mathrm{cm}$. Ten divisions of the Vernier scale correspond to nine divisions of the main scale. The figure below on the left shows the reading of this calipers with no gap between its two jaws. The figure on the right shows the reading with a solid sphere held between the jaws. The correct diameter of the sphere is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$3.07\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "B",
+     "text": "$3.11\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.15\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "D",
+     "text": "$3.17\\ \\mathrm{cm}$"
+    }
+   ],
+   "images": [
+    "img/units-dimensions/2021_P1_Physics_Q01_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2021_P2_Physics_Q04",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2021,
+   "paper": 2,
+   "type": "multi_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "A physical quantity $\\vec{S}$ is defined as $\\vec{S} = (\\vec{E} \\times \\vec{B})/\\mu_0$, where $\\vec{E}$ is electric field, $\\vec{B}$ is magnetic field and $\\mu_0$ is the permeability of free space. The dimensions of $\\vec{S}$ are the same as the dimensions of which of the following quantity(ies) ?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{Energy}{Charge \\times Current}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{Force}{Length \\times Time}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{Energy}{Volume}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{Power}{Area}$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B",
+     "D"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2020_P1_Physics_Q09",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2020,
+   "paper": 1,
+   "type": "multi_correct",
+   "concepts": [
+    "units"
+   ],
+   "question": "Sometimes it is convenient to construct a system of units so that all quantities can be expressed in terms of only one physical quantity. In one such system, dimensions of different quantities are given in terms of a quantity $X$ as follows: $[\\text{position}] = [X^{\\alpha}]$; $[\\text{speed}] = [X^{\\beta}]$; $[\\text{acceleration}] = [X^{p}]$; $[\\text{linear momentum}] = [X^{q}]$; $[\\text{force}] = [X^{r}]$. Then",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\alpha + p = 2\\beta$"
+    },
+    {
+     "label": "B",
+     "text": "$p + q - r = \\beta$"
+    },
+    {
+     "label": "C",
+     "text": "$p - q + r = \\alpha$"
+    },
+    {
+     "label": "D",
+     "text": "$p + q + r = \\beta$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A",
+     "B"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2020_P2_Physics_Q15",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2020,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "errors"
+   ],
+   "question": "Two capacitors with capacitance values $C_1 = 2000 \\pm 10\\ \\mathrm{pF}$ and $C_2 = 3000 \\pm 15\\ \\mathrm{pF}$ are connected in series. The voltage applied across this combination is $V = 5.00 \\pm 0.02\\ \\mathrm{V}$. The percentage error in the calculation of the energy stored in this combination of capacitors is ________.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "range",
+    "min": 1.3,
+    "max": 1.3
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2019_P1_Physics_Q03",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2019,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "homogeneity"
+   ],
+   "question": "A current carrying wire heats a metal rod. The wire provides a constant power ($P$) to the rod. The metal rod is enclosed in an insulated container. It is observed that the temperature ($T$) in the metal rod changes with time ($t$) as\n$$T(t) = T_0(1 + \\beta t^{\\frac{1}{4}}),$$\nwhere $\\beta$ is a constant with appropriate dimension while $T_0$ is a constant with dimension of temperature. The heat capacity of the metal is,",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{4P(T(t)-T_0)^3}{\\beta^4 T_0^4}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{4P(T(t)-T_0)^4}{\\beta^4 T_0^5}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{4P(T(t)-T_0)^2}{\\beta^4 T_0^3}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{4P(T(t)-T_0)}{\\beta^4 T_0^2}$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2019_P1_Physics_Q11",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2019,
+   "paper": 1,
+   "type": "multi_correct",
+   "concepts": [
+    "units",
+    "dimformula"
+   ],
+   "question": "Let us consider a system of units in which mass and angular momentum are dimensionless. If length has dimension of $L$, which of the following statement(s) is/are correct?",
+   "options": [
+    {
+     "label": "A",
+     "text": "The dimension of linear momentum is $L^{-1}$"
+    },
+    {
+     "label": "B",
+     "text": "The dimension of energy is $L^{-2}$"
+    },
+    {
+     "label": "C",
+     "text": "The dimension of force is $L^{-3}$"
+    },
+    {
+     "label": "D",
+     "text": "The dimension of power is $L^{-5}$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -1,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen and both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2019_P2_Physics_Q14",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2019,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "errors",
+    "instruments"
+   ],
+   "question": "An optical bench has $1.5 \\ \\mathrm{m}$ long scale having four equal divisions in each $\\mathrm{cm}$. While measuring the focal length of a convex lens, the lens is kept at $75 \\ \\mathrm{cm}$ mark of the scale and the object pin is kept at $45 \\ \\mathrm{cm}$ mark. The image of the object pin on the other side of the lens overlaps with image pin that is kept at $135 \\ \\mathrm{cm}$ mark. In this experiment, the percentage error in the measurement of the focal length of the lens is ______.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "range",
+    "min": 1.35,
+    "max": 1.45
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2018_P1_Physics_Q15",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "In electromagnetic theory, the electric and magnetic phenomena are related to each other. Therefore, the dimensions of electric and magnetic quantities must also be related to each other. In the questions below, $[E]$ and $[B]$ stand for dimensions of electric and magnetic fields respectively, while $[\\varepsilon_0]$ and $[\\mu_0]$ stand for dimensions of the permittivity and permeability of free space respectively. $[L]$ and $[T]$ are dimensions of length and time respectively. All the quantities are given in SI units.\n\n(There are two questions based on PARAGRAPH \"X\", the question given below is one of them)\n\nThe relation between $[E]$ and $[B]$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$[E] = [B] [L] [T]$"
+    },
+    {
+     "label": "B",
+     "text": "$[E] = [B] [L]^{-1} [T]$"
+    },
+    {
+     "label": "C",
+     "text": "$[E] = [B] [L] [T]^{-1}$"
+    },
+    {
+     "label": "D",
+     "text": "$[E] = [B] [L]^{-1} [T]^{-1}$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2018_P1_Physics_Q16",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "In electromagnetic theory, the electric and magnetic phenomena are related to each other. Therefore, the dimensions of electric and magnetic quantities must also be related to each other. In the questions below, $[E]$ and $[B]$ stand for dimensions of electric and magnetic fields respectively, while $[\\varepsilon_0]$ and $[\\mu_0]$ stand for dimensions of the permittivity and permeability of free space respectively. $[L]$ and $[T]$ are dimensions of length and time respectively. All the quantities are given in SI units.\n\n(There are two questions based on PARAGRAPH \"X\", the question given below is one of them)\n\nThe relation between $[\\epsilon_0]$ and $[\\mu_0]$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$[\\mu_0] = [\\epsilon_0] [L]^2 [T]^{-2}$"
+    },
+    {
+     "label": "B",
+     "text": "$[\\mu_0] = [\\epsilon_0] [L]^{-2} [T]^2$"
+    },
+    {
+     "label": "C",
+     "text": "$[\\mu_0] = [\\epsilon_0]^{-1} [L]^2 [T]^{-2}$"
+    },
+    {
+     "label": "D",
+     "text": "$[\\mu_0] = [\\epsilon_0]^{-1} [L]^{-2} [T]^2$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "D"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2018_P1_Physics_Q17",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation $z = x/y$. If the errors in $x$, $y$ and $z$ are $\\Delta x$, $\\Delta y$ and $\\Delta z$, respectively, then\n$$\nz \\pm \\Delta z = \\frac{x \\pm \\Delta x}{y \\pm \\Delta y} = \\frac{x}{y} \\left(1 \\pm \\frac{\\Delta x}{x}\\right) \\left(1 \\pm \\frac{\\Delta y}{y}\\right)^{-1}.\n$$\nThe series expansion for $\\left(1 \\pm \\frac{\\Delta y}{y}\\right)^{-1}$, to first power in $\\Delta y/y$, is $1 \\mp (\\Delta y/y)$. The relative errors in independent variables are always added. So the error in $z$ will be\n$$\n\\Delta z = z \\left( \\frac{\\Delta x}{x} + \\frac{\\Delta y}{y} \\right).\n$$\nThe above derivation makes the assumption that $\\Delta x/x \\ll 1$, $\\Delta y/y \\ll 1$. Therefore, the higher powers of these quantities are neglected.\n\n(There are two questions based on PARAGRAPH \"A\", the question given below is one of them)\n\nConsider the ratio $r = \\frac{(1-a)}{(1+a)}$ to be determined by measuring a dimensionless quantity $a$. If the error in the measurement of $a$ is $\\Delta a$ ($\\Delta a/a \\ll 1$), then what is the error $\\Delta r$ in determining $r$?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{\\Delta a}{(1+a)^2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{2\\Delta a}{(1+a)^2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{2\\Delta a}{(1-a^2)}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2a\\Delta a}{(1-a^2)}$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2018_P1_Physics_Q18",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation $z = x/y$. If the errors in $x$, $y$ and $z$ are $\\Delta x$, $\\Delta y$ and $\\Delta z$, respectively, then\n$$\nz \\pm \\Delta z = \\frac{x \\pm \\Delta x}{y \\pm \\Delta y} = \\frac{x}{y} \\left(1 \\pm \\frac{\\Delta x}{x}\\right) \\left(1 \\pm \\frac{\\Delta y}{y}\\right)^{-1}.\n$$\nThe series expansion for $\\left(1 \\pm \\frac{\\Delta y}{y}\\right)^{-1}$, to first power in $\\Delta y/y$, is $1 \\mp (\\Delta y/y)$. The relative errors in independent variables are always added. So the error in $z$ will be\n$$\n\\Delta z = z \\left( \\frac{\\Delta x}{x} + \\frac{\\Delta y}{y} \\right).\n$$\nThe above derivation makes the assumption that $\\Delta x/x \\ll 1$, $\\Delta y/y \\ll 1$. Therefore, the higher powers of these quantities are neglected.\n\n(There are two questions based on PARAGRAPH \"A\", the question given below is one of them)\n\nIn an experiment the initial number of radioactive nuclei is 3000. It is found that $1000 \\pm 40$ nuclei decayed in the first 1.0 s. For $|x| \\ll 1$, $\\ln(1 + x) = x$ up to first power in $x$. The error $\\Delta \\lambda$, in the determination of the decay constant $\\lambda$, in $\\mathrm{s^{-1}}$, is",
+   "options": [
+    {
+     "label": "A",
+     "text": "0.04"
+    },
+    {
+     "label": "B",
+     "text": "0.03"
+    },
+    {
+     "label": "C",
+     "text": "0.02"
+    },
+    {
+     "label": "D",
+     "text": "0.01"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2018_P2_Physics_Q11",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "A steel wire of diameter $0.5\\,mm$ and Young's modulus $2 \\times 10^{11}\\,N\\,m^{-2}$ carries a load of mass $M$. The length of the wire with the load is $1.0\\,m$. A vernier scale with 10 divisions is attached to the end of this wire. Next to the steel wire is a reference wire to which a main scale, of least count $1.0\\,mm$, is attached. The 10 divisions of the vernier scale correspond to 9 divisions of the main scale. Initially, the zero of vernier scale coincides with the zero of main scale. If the load on the steel wire is increased by $1.2\\,kg$, the vernier scale division which coincides with a main scale division is _________. Take $g = 10\\,m\\,s^{-2}$ and $\\pi = 3.2$.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 3
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2017_P2_Physics_Q07",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2017,
+   "paper": 2,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "A person measures the depth of a well by measuring the time interval between dropping a stone and receiving the sound of impact with the bottom of the well. The error in his measurement of time is $\\delta T = 0.01$ seconds and he measures the depth of the well to be $L = 20$ meters. Take the acceleration due to gravity $g = 10\\ \\mathrm{ms^{-2}}$ and the velocity of sound is $300\\ \\mathrm{ms^{-1}}$. Then the fractional error in the measurement, $\\delta L/L$, is closest to",
+   "options": [
+    {
+     "label": "A",
+     "text": "0.2%"
+    },
+    {
+     "label": "B",
+     "text": "1%"
+    },
+    {
+     "label": "C",
+     "text": "3%"
+    },
+    {
+     "label": "D",
+     "text": "5%"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "NEET_2024_Q13",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2024,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "In an electrical circuit, the voltage is measured as \\( V = ( 200 \\pm 4 ) \\) volt and the current is measured as \\( I = ( 20 \\pm 0.2 ) \\mathrm { A } \\). The value of the resistance is:",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( ( 10 \\pm 4.2 ) \\Omega \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( ( 10 \\pm 0.3 ) \\Omega \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( ( 10 \\pm 0.1 ) \\Omega \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( ( 10 \\pm 0.8 ) \\Omega \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2024_Q27",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2024,
+   "type": "single_correct",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "The pitch of an error free screw gauge is 1 mm and there are 100 divisions on the circular scale. While measuring the diameter of a thick wire, the pitch scale reads 1 mm and \\( 63 ^ { \\text {rd } } \\) division on the circular scale coincides with the reference line. The diameter of the wire is:",
+   "options": [
+    {
+     "label": "1",
+     "text": "1.63 cm"
+    },
+    {
+     "label": "2",
+     "text": "0.163 cm"
+    },
+    {
+     "label": "3",
+     "text": "0.163 m"
+    },
+    {
+     "label": "4",
+     "text": "1.63 m"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2024_Q40",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2024,
+   "type": "single_correct",
+   "concepts": [
+    "homogeneity"
+   ],
+   "question": "The potential energy of a particle moving along \\(x\\)-direction varies as \\(V = \\frac{Ax^{2}}{\\sqrt{x} + B}\\). The dimensions of \\(\\frac{A^{2}}{B}\\) are:",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\(\\left[M^{3/2}L^{1/2}T^{-3}\\right]\\)"
+    },
+    {
+     "label": "2",
+     "text": "\\(\\left[M^{1/2}LT^{-3}\\right]\\)"
+    },
+    {
+     "label": "3",
+     "text": "\\(\\left[M^{2}L^{1/2}T^{-4}\\right]\\)"
+    },
+    {
+     "label": "4",
+     "text": "\\(\\left[\\mathrm{ML}^{2}\\mathrm{T}^{-4}\\right]\\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2023_Q11",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2023,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "The errors in the measurement which arise due to unpredictable fluctuations in temperature and voltage supply are :",
+   "options": [
+    {
+     "label": "1",
+     "text": "Random errors"
+    },
+    {
+     "label": "2",
+     "text": "Instrumental errors"
+    },
+    {
+     "label": "3",
+     "text": "Personal errors"
+    },
+    {
+     "label": "4",
+     "text": "Least count errors"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2023_Q31",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2023,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "A metal wire has mass \\( ( 0.4 \\pm 0.002 ) \\mathrm { g } \\), radius \\( ( 0.3 \\pm 0.001 ) \\mathrm { mm } \\) and length \\( ( 5 \\pm 0.02 ) \\mathrm { cm } \\). The maximum possible percentage error in the measurement of density will nearly be:",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( 1.4 \\% \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( 1.2 \\% \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( 1.3 \\% \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( 1.6 \\% \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2021_Q14",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2021,
+   "type": "single_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "If \\( E \\) and \\( G \\) respectively denote energy and gravitational constant, then \\( \\frac { E } { G } \\) has the dimensions of :",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( [ \\mathrm { M } ] \\left[ \\mathrm { L } ^ { - 1 } \\right] \\left[ \\mathrm { T } ^ { - 1 } \\right] \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( [ \\mathrm { M } ] \\left[ \\mathrm { L } ^ { 0 } \\right] \\left[ \\mathrm { T } ^ { 0 } \\right] \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\left[ \\mathrm { M } ^ { 2 } \\right] \\left[ \\mathrm { L } ^ { - 2 } \\right] \\left[ \\mathrm { T } ^ { - 1 } \\right] \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\left[ \\mathrm { M } ^ { 2 } \\right] \\left[ \\mathrm { L } ^ { - 1 } \\right] \\left[ \\mathrm { T } ^ { 0 } \\right] \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2021_Q18",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2021,
+   "type": "single_correct",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "A screw gauge gives the following readings when used to measure the diameter of a wire Main scale reading : 0 mm Circular scale reading : 52 divisions Given that 1 mm on main scale corresponds to 100 divisions on the circular scale. The diameter of the wire from the above data is :",
+   "options": [
+    {
+     "label": "1",
+     "text": "0.026 cm"
+    },
+    {
+     "label": "2",
+     "text": "0.26 cm"
+    },
+    {
+     "label": "3",
+     "text": "0.052 cm"
+    },
+    {
+     "label": "4",
+     "text": "0.52 cm"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2021_Q28",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2021,
+   "type": "single_correct",
+   "concepts": [
+    "units"
+   ],
+   "question": "If force [F], acceleration [A] and time [T] are chosen as the fundamental physical quantities. Find the dimensions of energy.",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( [ \\mathrm { F } ] [ \\mathrm { A } ] \\left[ \\mathrm { T } ^ { 2 } \\right] \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( [ \\mathrm { F } ] [ \\mathrm { A } ] \\left[ \\mathrm { T } ^ { - 1 } \\right] \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( [ \\mathrm { F } ] \\left[ \\mathrm { A } ^ { - 1 } \\right] [ \\mathrm { T } ] \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( [ \\mathrm { F } ] [ \\mathrm { A } ] [ \\mathrm { T } ] \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2020_Q146",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2020,
+   "type": "single_correct",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "A screw gauge has least count of 0.01 mm and there are 50 divisions in its circular scale. The pitch of the screw gauge is :",
+   "options": [
+    {
+     "label": "1",
+     "text": "0.01 mm"
+    },
+    {
+     "label": "2",
+     "text": "0.25 mm"
+    },
+    {
+     "label": "3",
+     "text": "0.5 mm"
+    },
+    {
+     "label": "4",
+     "text": "1.0 mm"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2020_Q167",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2020,
+   "type": "single_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "Dimensions of stress are :",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( \\left[ \\mathrm { MLT } ^ { - 2 } \\right] \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( \\left[ \\mathrm { ML } ^ { 2 } \\mathrm {~T} ^ { - 2 } \\right] \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\left[ \\mathrm { ML } ^ { 0 } \\mathrm {~T} ^ { - 2 } \\right] \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\left[ \\mathrm { ML } ^ { - 1 } \\mathrm {~T} ^ { - 2 } \\right] \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2020_Q176",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2020,
+   "type": "single_correct",
+   "concepts": [
+    "sigfig"
+   ],
+   "question": "Taking into account of the significant figures, what is the value of \\( 9.99 \\mathrm{~m} - 0.0099 \\mathrm{~m} \\) ?",
+   "options": [
+    {
+     "label": "1",
+     "text": "9.9801 m"
+    },
+    {
+     "label": "2",
+     "text": "9.98 m"
+    },
+    {
+     "label": "3",
+     "text": "9.980 m"
+    },
+    {
+     "label": "4",
+     "text": "9.9 m"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2019_Q44",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2019,
+   "type": "single_correct",
+   "concepts": [
+    "errors"
+   ],
+   "question": "In an experiment, the percentage of error occurred in the measurement of physical quantities \\( A , B , C \\) and D are \\( 1 \\% , 2 \\% , 3 \\% \\) and \\( 4 \\% \\) respectively. Then the maximum percentage of error in the measurement \\( X \\), where \\( X = \\frac { A ^ { 2 } B ^ { 1 / 2 } } { C ^ { 1 / 3 } D ^ { 3 } } \\), will be :",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( \\left( \\frac { 3 } { 13 } \\right) \\% \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( 16 \\% \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( - 10 \\% \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( 10 \\% \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2019_Q6",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2019,
+   "type": "single_correct",
+   "concepts": [
+    "units"
+   ],
+   "question": "The unit of thermal conductivity is:",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( \\mathrm { Jm } \\mathrm { K } ^ { - 1 } \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( \\mathrm { J } \\mathrm { m } ^ { - 1 } \\mathrm {~K} ^ { - 1 } \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\mathrm { Wm } \\mathrm { K } ^ { - 1 } \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\mathrm { W } \\mathrm { m } ^ { - 1 } \\mathrm {~K} ^ { - 1 } \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2018_Q37",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2018,
+   "type": "single_correct",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "A student measured the diameter of a small steel ball using a screw gauge of least count 0.001 cm . The main scale reading is 5 mm and zero of circular scale division coincides with 25 divisions above the reference level. If screw gauge has a zero error of - 0.004 cm , the correct diameter of the ball is",
+   "options": [
+    {
+     "label": "1",
+     "text": "0.053 cm"
+    },
+    {
+     "label": "2",
+     "text": "0.525 cm"
+    },
+    {
+     "label": "3",
+     "text": "0.521 cm"
+    },
+    {
+     "label": "4",
+     "text": "0.529 cm"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2017_Q11",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2017,
+   "type": "single_correct",
+   "concepts": [
+    "method"
+   ],
+   "question": "A physical quantity of the dimensions of length that can be formed out of \\( c , G \\) and \\( \\frac { \\mathrm { e } ^ { 2 } } { 4 \\pi \\epsilon _ { 0 } } \\) is [ \\( c \\) is velocity of light, G is universal constant of gravitation and e is charge] :",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( \\frac { 1 } { c ^ { 2 } } \\left[ G \\frac { \\mathrm { e } ^ { 2 } } { 4 \\pi \\epsilon _ { 0 } } \\right] ^ { 1 / 2 } \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( c ^ { 2 } \\left[ \\mathrm { G } \\frac { \\mathrm { e } ^ { 2 } } { 4 \\pi \\epsilon _ { 0 } } \\right] ^ { 1 / 2 } \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\frac { 1 } { c ^ { 2 } } \\left[ \\frac { e ^ { 2 } } { G 4 \\pi \\epsilon _ { 0 } } \\right] ^ { 1 / 2 } \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\frac { 1 } { c } \\mathrm { G } \\frac { \\mathrm { e } ^ { 2 } } { 4 \\pi \\epsilon _ { 0 } } \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "PR-UD-01",
+   "type": "single_correct",
+   "concepts": [
+    "limits"
+   ],
+   "question": "The period $T$ of a pendulum may depend on its length $l$, on $g$ and on the angular amplitude $\\theta_0$. What can dimensional analysis ALONE tell us?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$T = k\\sqrt{l/g}$ with $k$ a pure number independent of $\\theta_0$"
+    },
+    {
+     "label": "B",
+     "text": "$T = \\sqrt{l/g}\\,f(\\theta_0)$, where the function $f$ cannot be found by dimensions"
+    },
+    {
+     "label": "C",
+     "text": "$T = k\\,\\theta_0\\sqrt{l/g}$"
+    },
+    {
+     "label": "D",
+     "text": "$T$ cannot depend on $\\theta_0$ at all"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "$\\theta_0$ is dimensionless, so any function of it is allowed. Dimensions fix only $\\sqrt{l/g}$. (For large amplitudes $f(\\theta_0) = 2\\pi(1 + \\theta_0^2/16 + \\dots)$.)",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-UD-02",
+   "type": "numerical",
+   "concepts": [
+    "method"
+   ],
+   "question": "The speed $v$ of ripples on water depends on surface tension $\\sigma$, density $\\rho$ and wavelength $\\lambda$ as $v \\propto \\sigma^a \\rho^b \\lambda^c$. Find $a + b + c$.",
+   "answer": {
+    "kind": "number",
+    "value": -0.5
+   },
+   "solution": "$[\\sigma] = MT^{-2}$. M: $a + b = 0$; L: $-3b + c = 1$; T: $-2a = -1$. So $a = \\tfrac12$, $b = -\\tfrac12$, $c = -\\tfrac12$ and $a+b+c = -0.5$.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-UD-03",
+   "type": "numerical",
+   "concepts": [
+    "units"
+   ],
+   "question": "In a new system the unit of mass is $2\\,\\mathrm{kg}$, of length $4\\,\\mathrm{m}$ and of time $2\\,\\mathrm{s}$. How many new units of energy make $1\\,\\mathrm{J}$?",
+   "answer": {
+    "kind": "number",
+    "value": 0.125
+   },
+   "solution": "New unit of energy $= 2 \\times 4^2 / 2^2 = 8\\,\\mathrm{J}$, so $1\\,\\mathrm{J} = 1/8 = 0.125$ new units.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-UD-04",
+   "type": "single_correct",
+   "concepts": [
+    "homogeneity"
+   ],
+   "question": "The displacement of a particle is $x = \\dfrac{a t^2}{b + t}$. The dimensions of $a$ and $b$ are",
+   "options": [
+    {
+     "label": "A",
+     "text": "$[a] = LT^{-2}$, $[b] = T$"
+    },
+    {
+     "label": "B",
+     "text": "$[a] = LT^{-1}$, $[b] = T$"
+    },
+    {
+     "label": "C",
+     "text": "$[a] = LT^{-1}$, $[b] = T^{-1}$"
+    },
+    {
+     "label": "D",
+     "text": "$[a] = L$, $[b] = T^{2}$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "$b$ is added to $t$, so $[b] = T$. Then $L = [a]T^2/T$, giving $[a] = LT^{-1}$.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-UD-05",
+   "type": "numerical",
+   "concepts": [
+    "errors"
+   ],
+   "question": "$g$ is found from $T = 2\\pi\\sqrt{l/g}$. The length is $l = 100.0 \\pm 0.1\\,\\mathrm{cm}$ and the time for 20 oscillations is $40 \\pm 1\\,\\mathrm{s}$. The maximum percentage error in $g$ is",
+   "answer": {
+    "kind": "range",
+    "min": 5.0,
+    "max": 5.2
+   },
+   "solution": "$\\Delta g/g = \\Delta l/l + 2\\Delta T/T = 0.1\\% + 2 \\times (1/40) \\times 100\\% = 5.1\\%$.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-UD-06",
+   "type": "single_correct",
+   "concepts": [
+    "sigfig"
+   ],
+   "question": "Evaluate $(2.5 \\times 3.20) + 1.234$ with the correct number of significant figures.",
+   "options": [
+    {
+     "label": "A",
+     "text": "$9.234$"
+    },
+    {
+     "label": "B",
+     "text": "$9.23$"
+    },
+    {
+     "label": "C",
+     "text": "$9.2$"
+    },
+    {
+     "label": "D",
+     "text": "$9$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$2.5 \\times 3.20 = 8.0$ (2 significant figures). $8.0 + 1.234 = 9.234$, rounded to the least decimal place (one) gives $9.2$.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-UD-07",
+   "type": "numerical",
+   "concepts": [
+    "instruments"
+   ],
+   "question": "A screw gauge has pitch $1\\,\\mathrm{mm}$ and 100 circular divisions. Its zero error is $+0.03\\,\\mathrm{mm}$. For a wire the main scale reads $2\\,\\mathrm{mm}$ and the circular scale reads 47. The diameter (in mm) is",
+   "answer": {
+    "kind": "number",
+    "value": 2.44
+   },
+   "solution": "Least count $= 0.01\\,\\mathrm{mm}$. Observed $= 2 + 47 \\times 0.01 = 2.47\\,\\mathrm{mm}$. Correct $= 2.47 - 0.03 = 2.44\\,\\mathrm{mm}$.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-UD-08",
+   "type": "multi_correct",
+   "concepts": [
+    "dimformula"
+   ],
+   "question": "Which pair(s) have the same dimensions?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Torque and work"
+    },
+    {
+     "label": "B",
+     "text": "Impulse and force"
+    },
+    {
+     "label": "C",
+     "text": "Planck's constant and angular momentum"
+    },
+    {
+     "label": "D",
+     "text": "Stress and strain"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A",
+     "C"
+    ]
+   },
+   "solution": "Torque and work: $ML^2T^{-2}$. $h$ and $L$: $ML^2T^{-1}$. Impulse is $MLT^{-1}$ but force is $MLT^{-2}$; strain is dimensionless.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-UD-09",
+   "type": "single_correct",
+   "concepts": [
+    "limits",
+    "homogeneity"
+   ],
+   "question": "Which WRONG formula would still pass a dimensional check?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$s = ut + at^2$"
+    },
+    {
+     "label": "B",
+     "text": "$v = u + at^2$"
+    },
+    {
+     "label": "C",
+     "text": "$s = ut^2$"
+    },
+    {
+     "label": "D",
+     "text": "$v^2 = u + 2as$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "Every term in (A) has dimension $L$, but the factor $\\tfrac12$ is missing. Dimensions cannot detect pure-number errors.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-UD-10",
+   "type": "single_correct",
+   "concepts": [
+    "method"
+   ],
+   "question": "The Planck length is built from $h$, $c$ and $G$. It is proportional to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\sqrt{hc/G}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\sqrt{hG/c^3}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{hG/c^5}$"
+    },
+    {
+     "label": "D",
+     "text": "$hG/c^2$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "$l \\propto h^a c^b G^c$. M: $a - c = 0$; L: $2a + b + 3c = 1$; T: $-a - b - 2c = 0$. So $a = c = \\tfrac12$, $b = -\\tfrac32$: $l \\propto \\sqrt{hG/c^3}$.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  }
+ ],
+ "sources": [
+  {
+   "dataset": "propar2750/jee-advanced",
+   "license": "MIT",
+   "url": "https://huggingface.co/datasets/propar2750/jee-advanced"
+  },
+  {
+   "dataset": "dipikakhullar/neet",
+   "license": "MIT",
+   "url": "https://huggingface.co/datasets/dipikakhullar/neet"
+  }
+ ]
+}
