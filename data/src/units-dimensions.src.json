@@ -41,7 +41,7 @@
       "name": "Deriving relations by dimensions",
       "blurb": "Build a formula (or a dimensionless group) from a list of quantities by matching powers.",
       "video": "RR-e-qwUuEI",
-      "release": "2026-12-15T18:00:00+05:30",
+      "release": "2026-12-15T06:00:00+05:30",
       "revise_at": "0:09",
       "revise_label": "the pendulum derivation",
       "solved_in_video": {}
@@ -51,7 +51,7 @@
       "name": "Limits of dimensional analysis",
       "blurb": "What dimensions can NOT tell you: numerical constants, dimensionless functions, sums of terms.",
       "video": "9HW4VQ0eY6o",
-      "release": "2026-12-15T18:00:00+05:30",
+      "release": "2026-12-15T06:00:00+05:30",
       "revise_at": "0:44",
       "revise_label": "what dimensions can't tell you",
       "solved_in_video": {}
@@ -61,7 +61,7 @@
       "name": "Propagation of errors",
       "blurb": "Absolute, relative and percentage errors; how they combine in sums, products and powers.",
       "video": "U3ekb8V4wVM",
-      "release": "2026-12-16T18:00:00+05:30",
+      "release": "2026-12-15T18:00:00+05:30",
       "revise_at": "0:09",
       "revise_label": "deriving ΔZ/Z = pΔA/A + …",
       "solved_in_video": {
@@ -75,7 +75,7 @@
       "name": "Significant figures",
       "blurb": "Counting significant figures and rounding results of calculations correctly.",
       "video": "kRsFPSmQTxo",
-      "release": "2026-12-16T18:00:00+05:30",
+      "release": "2026-12-15T18:00:00+05:30",
       "revise_at": "0:11",
       "revise_label": "why the two rules differ",
       "solved_in_video": {
@@ -88,7 +88,7 @@
       "name": "Vernier calipers & screw gauge",
       "blurb": "Least count, zero error and reading the instruments.",
       "video": "v5GY5BSm9V0",
-      "release": "2026-12-17T18:00:00+05:30",
+      "release": "2026-12-15T18:00:00+05:30",
       "revise_at": "0:19",
       "revise_label": "deriving the least count",
       "solved_in_video": {
