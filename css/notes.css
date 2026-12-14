@@ -66,3 +66,12 @@ table.dims th { color: var(--muted); font-weight: 600; font-size: 12px; text-tra
   main, .top { max-width: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* Content waiting for its video premiere */
+.locked { display: flex; gap: 12px; align-items: center; margin: 10px 0 18px; padding: 14px 16px;
+  border: 1px dashed var(--line); border-radius: 10px; background: var(--card); color: var(--muted); }
+.locked b { color: var(--ink); }
+.locked p { margin: 2px 0 0; font-size: 14px; }
+.lock-icon { font-size: 22px; }
+.box.is-locked { border-left-color: var(--line); }
+.box.is-locked .locked { margin: 8px 0 0; border: 0; padding: 0; background: none; }
