@@ -95,3 +95,8 @@ select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid 
   .prow { grid-template-columns: 1fr auto; }
   .prow .bar { grid-column: 1 / -1; order: 3; }
 }
+
+/* chapter picker above the title */
+.chapter-switch { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 .2rem; }
+.chapter-switch a { font-size: .8rem; padding: .2rem .6rem; border: 1px solid var(--line, #2a2e36); border-radius: 999px; color: inherit; text-decoration: none; opacity: .7; }
+.chapter-switch a.current { opacity: 1; border-color: currentColor; font-weight: 600; }

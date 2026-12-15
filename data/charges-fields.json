@@ -1,0 +1,1621 @@
+{
+ "chapter": {
+  "class": 12,
+  "id": "charges-fields",
+  "ncert": "Class 12 Physics, Chapter 1 (Electric Charges and Fields)",
+  "title": "Electric Charges & Fields"
+ },
+ "concepts": [
+  {
+   "id": "charge",
+   "name": "Electric charge",
+   "blurb": "Charging by rubbing, quantisation q = ne, conservation and additivity.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "0:24",
+   "revise_label": "the three properties of charge",
+   "solved_in_video": {},
+   "start": 24
+  },
+  {
+   "id": "coulomb",
+   "name": "Coulomb's law",
+   "blurb": "Force between point charges, vector form, electric vs gravitational force.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "3:15",
+   "revise_label": "Coulomb's law and its vector form",
+   "solved_in_video": {
+    "NEET_2019_Q37": "5:37"
+   },
+   "start": 195
+  },
+  {
+   "id": "superposition",
+   "name": "Forces between multiple charges",
+   "blurb": "Superposition: add pairwise forces as vectors.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "6:54",
+   "revise_label": "the superposition principle",
+   "solved_in_video": {},
+   "start": 414
+  },
+  {
+   "id": "field",
+   "name": "Electric field",
+   "blurb": "E = F/q₀, field of a point charge and of a system of charges.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "9:04",
+   "revise_label": "the definition of E",
+   "solved_in_video": {
+    "NEET_2018_Q22": "9:54"
+   },
+   "start": 544
+  },
+  {
+   "id": "flux",
+   "name": "Field lines and electric flux",
+   "blurb": "Rules for field lines, flux ΔΦ = E·ΔS.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "11:07",
+   "revise_label": "the definition of flux",
+   "solved_in_video": {},
+   "start": 667
+  },
+  {
+   "id": "dipole",
+   "name": "Electric dipole",
+   "blurb": "Dipole moment, axial and equatorial fields, the 1/r³ fall-off.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "0:24",
+   "revise_label": "the axial field derivation",
+   "solved_in_video": {
+    "NEET_2022_Q42": "3:33"
+   },
+   "start": 24
+  },
+  {
+   "id": "torque",
+   "name": "Dipole in a uniform field",
+   "blurb": "Zero net force, torque τ = p × E, stable and unstable equilibrium.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "4:27",
+   "revise_label": "the torque derivation",
+   "solved_in_video": {
+    "NEET_2023_Q2": "5:36"
+   },
+   "start": 267
+  },
+  {
+   "id": "gauss",
+   "name": "Gauss's law",
+   "blurb": "Flux through a closed surface = q_enc/ε₀; continuous charge distributions.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "6:40",
+   "revise_label": "Gauss's law from a sphere",
+   "solved_in_video": {
+    "2022_P2_Physics_Q06": "8:59"
+   },
+   "start": 400
+  },
+  {
+   "id": "gaussapps",
+   "name": "Applications of Gauss's law",
+   "blurb": "Infinite line, infinite sheet, spherical shell.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "10:15",
+   "revise_label": "the line, sheet and shell fields",
+   "solved_in_video": {
+    "NEET_2019_Q36": "12:30"
+   },
+   "start": 615
+  }
+ ],
+ "questions": [
+  {
+   "id": "2026_P2_Physics_Q08",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2026,
+   "paper": 2,
+   "type": "multi_correct",
+   "concepts": [
+    "torque"
+   ],
+   "question": "Consider an electric dipole comprising two charges $+q$ and $-q$ each with mass $m$, separated by a fixed distance $d$ and initially at rest with its dipole moment pointing along $\\hat{i}$. A uniform electric field $E\\hat{j}$ is turned on at time $t = 0$ and it is turned off at $t = t_f$, when the dipole moment makes an angle $\\theta_f$ with $\\hat{i}$. Neglecting any sources of energy loss, correct option(s) is/are:",
+   "options": [
+    {
+     "label": "A",
+     "text": "The center of mass of the dipole is deflected towards $\\hat{j}$ in the presence of the field."
+    },
+    {
+     "label": "B",
+     "text": "If the magnitude of the final angular velocity $\\omega_f = \\sqrt{\\frac{2qE}{md}}$, then $\\theta_f = \\frac{\\pi}{6}$."
+    },
+    {
+     "label": "C",
+     "text": "If $\\theta_f = \\pi/3$, then the change in kinetic energy of the dipole is given by $2\\sqrt{3}\\,qEd$."
+    },
+    {
+     "label": "D",
+     "text": "For $\\theta_f = \\pi/4$, the dipole rotates around its center of mass with a constant angular velocity after $t > t_f$."
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "any_of",
+    "value": [
+     {
+      "kind": "option",
+      "value": [
+       "B",
+       "D"
+      ]
+     },
+     {
+      "kind": "option",
+      "value": [
+       "D"
+      ]
+     }
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -1,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2025_P2_Physics_Q07",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2025,
+   "paper": 2,
+   "type": "multi_correct",
+   "concepts": [
+    "superposition",
+    "gaussapps"
+   ],
+   "question": "Six infinitely large and thin non-conducting sheets are fixed in configurations I and II. As shown in the figure, the sheets carry uniform surface charge densities which are indicated in terms of $\\sigma_0$. The separation between any two consecutive sheets is $1\\,\\mu\\mathrm{m}$. The various regions between the sheets are denoted as 1, 2, 3, 4 and 5. If $\\sigma_0 = 9\\,\\mu\\mathrm{C/m^2}$, then which of the following statements is/are correct: (Take permittivity of free space $\\varepsilon_0 = 9 \\times 10^{-12}\\,\\mathrm{F/m}$)",
+   "options": [
+    {
+     "label": "A",
+     "text": "In region 4 of the configuration I, the magnitude of the electric field is zero."
+    },
+    {
+     "label": "B",
+     "text": "In region 3 of the configuration II, the magnitude of the electric field is $\\frac{\\sigma_0}{\\varepsilon_0}$."
+    },
+    {
+     "label": "C",
+     "text": "Potential difference between the first and the last sheets of the configuration I is 5 V."
+    },
+    {
+     "label": "D",
+     "text": "Potential difference between the first and the last sheets of the configuration II is zero."
+    }
+   ],
+   "images": [
+    "img/charges-fields/2025_P2_Physics_Q07_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2024_P1_Physics_Q01",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2024,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "coulomb"
+   ],
+   "question": "A dimensionless quantity is constructed in terms of electronic charge $e$, permittivity of free space $\\varepsilon_0$, Planck’s constant $h$, and speed of light $c$. If the dimensionless quantity is written as $e^{\\alpha} \\varepsilon_0^{\\beta} h^{\\gamma} c^{\\delta}$ and $n$ is a non-zero integer, then $(\\alpha, \\beta, \\gamma, \\delta)$ is given by",
+   "options": [
+    {
+     "label": "A",
+     "text": "$(2n, -n, -n, -n)$"
+    },
+    {
+     "label": "B",
+     "text": "$(n, -n, -2n, -n)$"
+    },
+    {
+     "label": "C",
+     "text": "$(n, -n, -n, -2n)$"
+    },
+    {
+     "label": "D",
+     "text": "$(2n, -n, -2n, -2n)$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2024_P1_Physics_Q03",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2024,
+   "paper": 1,
+   "type": "single_correct",
+   "concepts": [
+    "coulomb"
+   ],
+   "question": "Two beads, each with charge $q$ and mass $m$, are on a horizontal, frictionless, non-conducting, circular hoop of radius $R$. One of the beads is glued to the hoop at some point, while the other one performs small oscillations about its equilibrium position along the hoop. The square of the angular frequency of the small oscillations is given by\n\n[$\\varepsilon_0$ is the permittivity of free space.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "$q^2 / (4\\pi\\varepsilon_0 R^3 m)$"
+    },
+    {
+     "label": "B",
+     "text": "$q^2 / (32\\pi\\varepsilon_0 R^3 m)$"
+    },
+    {
+     "label": "C",
+     "text": "$q^2 / (8\\pi\\varepsilon_0 R^3 m)$"
+    },
+    {
+     "label": "D",
+     "text": "$q^2 / (16\\pi\\varepsilon_0 R^3 m)$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2024_P2_Physics_Q05",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2024,
+   "paper": 2,
+   "type": "multi_correct",
+   "concepts": [
+    "torque",
+    "gaussapps"
+   ],
+   "question": "A small electric dipole $\\vec{p}_0$, having a moment of inertia $I$ about its center, is kept at a distance $r$ from the center of a spherical shell of radius $R$. The surface charge density $\\sigma$ is uniformly distributed on the spherical shell. The dipole is initially oriented at a small angle $\\theta$ as shown in the figure. While staying at a distance $r$, the dipole is free to rotate about its center.\n\n\n\nIf released from rest, then which of the following statement(s) is(are) correct?\n\n[$\\varepsilon_0$ is the permittivity of free space.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "The dipole will undergo small oscillations at any finite value of $r$."
+    },
+    {
+     "label": "B",
+     "text": "The dipole will undergo small oscillations at any finite value of $r > R$."
+    },
+    {
+     "label": "C",
+     "text": "The dipole will undergo small oscillations with an angular frequency of $\\sqrt{\\frac{2\\sigma p_0}{\\varepsilon_0 I}}$ at $r = 2R$."
+    },
+    {
+     "label": "D",
+     "text": "The dipole will undergo small oscillations with an angular frequency of $\\sqrt{\\frac{\\sigma p_0}{100\\varepsilon_0 I}}$ at $r = 10R$."
+    }
+   ],
+   "images": [
+    "img/charges-fields/2024_P2_Physics_Q05_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B",
+     "D"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2024_P2_Physics_Q10",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2024,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "flux"
+   ],
+   "question": "A charge is kept at the central point P of a cylindrical region. The two edges subtend a half-angle $\\theta$ at P, as shown in the figure. When $\\theta = 30^\\circ$, then the electric flux through the curved surface of the cylinder is $\\Phi$. If $\\theta = 60^\\circ$, then the electric flux through the curved surface becomes $\\Phi/\\sqrt{n}$, where the value of $n$ is ______.",
+   "options": [],
+   "images": [
+    "img/charges-fields/2024_P2_Physics_Q10_0.jpg"
+   ],
+   "answer": {
+    "kind": "number",
+    "value": 3
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2022_P2_Physics_Q06",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2022,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "flux",
+    "gauss"
+   ],
+   "question": "A charge $q$ is surrounded by a closed surface consisting of an inverted cone of height $h$ and base radius $R$, and a hemisphere of radius $R$ as shown in the figure. The electric flux through the conical surface is $\\frac{n\\,q}{6\\,\\epsilon_0}$ (in SI units). The value of $n$ is ______.",
+   "options": [],
+   "images": [
+    "img/charges-fields/2022_P2_Physics_Q06_0.jpg"
+   ],
+   "answer": {
+    "kind": "number",
+    "value": 3
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": -1,
+    "partial": []
+   }
+  },
+  {
+   "id": "2020_P1_Physics_Q10",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2020,
+   "paper": 1,
+   "type": "multi_correct",
+   "concepts": [
+    "field"
+   ],
+   "question": "A uniform electric field, $\\vec{E} = -400\\sqrt{3} \\hat{y} \\ \\mathrm{NC^{-1}}$ is applied in a region. A charged particle of mass $m$ carrying positive charge $q$ is projected in this region with an initial speed of $2\\sqrt{10} \\times 10^{6} \\ \\mathrm{ms^{-1}}$. This particle is aimed to hit a target T, which is 5 m away from its entry point into the field as shown schematically in the figure. Take $\\frac{q}{m} = 10^{10} \\ \\mathrm{Ckg^{-1}}$. Then",
+   "options": [
+    {
+     "label": "A",
+     "text": "the particle will hit T if projected at an angle $45^\\circ$ from the horizontal"
+    },
+    {
+     "label": "B",
+     "text": "the particle will hit T if projected either at an angle $30^\\circ$ or $60^\\circ$ from the horizontal"
+    },
+    {
+     "label": "C",
+     "text": "time taken by the particle to hit T could be $\\sqrt{\\frac{5}{6}} \\ \\mu\\mathrm{s}$ as well as $\\sqrt{\\frac{5}{2}} \\ \\mu\\mathrm{s}$"
+    },
+    {
+     "label": "D",
+     "text": "time taken by the particle to hit T is $\\sqrt{\\frac{5}{3}} \\ \\mu\\mathrm{s}$"
+    }
+   ],
+   "images": [
+    "img/charges-fields/2020_P1_Physics_Q10_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B",
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2020_P1_Physics_Q15",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2020,
+   "paper": 1,
+   "type": "numerical",
+   "concepts": [
+    "dipole"
+   ],
+   "question": "One end of a spring of negligible unstretched length and spring constant $k$ is fixed at the origin $(0,0)$. A point particle of mass $m$ carrying a positive charge $q$ is attached at its other end. The entire system is kept on a smooth horizontal surface. When a point dipole $\\vec{p}$ pointing towards the charge $q$ is fixed at the origin, the spring gets stretched to a length $l$ and attains a new equilibrium position (see figure below). If the point mass is now displaced slightly by $\\Delta l \\ll l$ from its equilibrium position and released, it is found to oscillate at frequency $\\frac{1}{\\delta} \\sqrt{\\frac{k}{m}}$. The value of $\\delta$ is ________.",
+   "options": [],
+   "images": [
+    "img/charges-fields/2020_P1_Physics_Q15_0.jpg"
+   ],
+   "answer": {
+    "kind": "any_of",
+    "value": [
+     {
+      "kind": "range",
+      "min": 0.5,
+      "max": 0.5
+     },
+     {
+      "kind": "range",
+      "min": 3.13,
+      "max": 3.15
+     }
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2020_P1_Physics_Q18",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2020,
+   "paper": 1,
+   "type": "numerical",
+   "concepts": [
+    "gauss"
+   ],
+   "question": "A circular disc of radius $R$ carries surface charge density $\\sigma(r) = \\sigma_0 \\left(1 - \\frac{r}{R}\\right)$, where $\\sigma_0$ is a constant and $r$ is the distance from the center of the disc. Electric flux through a large spherical surface that encloses the charged disc completely is $\\phi_0$. Electric flux through another spherical surface of radius $\\frac{R}{4}$ and concentric with the disc is $\\phi$. Then the ratio $\\frac{\\phi_0}{\\phi}$ is _________.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "range",
+    "min": 6.4,
+    "max": 6.4
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2019_P1_Physics_Q08",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2019,
+   "paper": 1,
+   "type": "multi_correct",
+   "concepts": [
+    "gauss"
+   ],
+   "question": "A charged shell of radius $R$ carries a total charge $Q$. Given $\\Phi$ as the flux of electric field through a closed cylindrical surface of height $h$, radius $r$ and with its center same as that of the shell. Here, center of the cylinder is a point on the axis of the cylinder which is equidistant from its top and bottom surfaces. Which of the following option(s) is/are correct?\n\n[$\\epsilon_0$ is the permittivity of free space]",
+   "options": [
+    {
+     "label": "A",
+     "text": "If $h > 2R$ and $r > R$ then $\\Phi = Q/\\epsilon_0$"
+    },
+    {
+     "label": "B",
+     "text": "If $h < 8R/5$ and $r = 3R/5$ then $\\Phi = 0$"
+    },
+    {
+     "label": "C",
+     "text": "If $h > 2R$ and $r = 3R/5$ then $\\Phi = Q/5\\epsilon_0$"
+    },
+    {
+     "label": "D",
+     "text": "If $h > 2R$ and $r = 4R/5$ then $\\Phi = Q/5\\epsilon_0$"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -1,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen"
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen and both of which are correct"
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2018_P2_Physics_Q03",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 2,
+   "type": "multi_correct",
+   "concepts": [
+    "gauss",
+    "gaussapps"
+   ],
+   "question": "An infinitely long thin non-conducting wire is parallel to the $z$-axis and carries a uniform line charge density $\\lambda$. It pierces a thin non-conducting spherical shell of radius $R$ in such a way that the arc $PQ$ subtends an angle $120^\\circ$ at the centre $O$ of the spherical shell, as shown in the figure. The permittivity of free space is $\\epsilon_0$. Which of the following statements is (are) true?",
+   "options": [
+    {
+     "label": "A",
+     "text": "The electric flux through the shell is $\\sqrt{3}R\\lambda/\\epsilon_0$"
+    },
+    {
+     "label": "B",
+     "text": "The $z$-component of the electric field is zero at all the points on the surface of the shell"
+    },
+    {
+     "label": "C",
+     "text": "The electric flux through the shell is $\\sqrt{2}R\\lambda/\\epsilon_0$"
+    },
+    {
+     "label": "D",
+     "text": "The electric field is normal to the surface of the shell at all points"
+    }
+   ],
+   "images": [
+    "img/charges-fields/2018_P2_Physics_Q03_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A",
+     "B"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 3,
+      "condition": "If all the four options are correct but ONLY three options are chosen."
+     },
+     {
+      "marks": 2,
+      "condition": "If three or more options are correct but ONLY two options are chosen, both of which are correct options."
+     },
+     {
+      "marks": 1,
+      "condition": "If two or more options are correct but ONLY one option is chosen and it is a correct option."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2018_P2_Physics_Q09",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 2,
+   "type": "numerical",
+   "concepts": [
+    "field"
+   ],
+   "question": "A particle, of mass $10^{-3} \\, \\mathrm{kg}$ and charge $1.0 \\, \\mathrm{C}$, is initially at rest. At time $t = 0$, the particle comes under the influence of an electric field $\\vec{E}(t) = E_0 \\sin \\omega t \\, \\hat{i}$, where $E_0 = 1.0 \\, \\mathrm{N \\, C^{-1}}$ and $\\omega = 10^3 \\, \\mathrm{rad \\, s^{-1}}$. Consider the effect of only the electrical force on the particle. Then the maximum speed, in $\\mathrm{m \\, s^{-1}}$, attained by the particle at subsequent times is __________.",
+   "options": [],
+   "images": [],
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "marking": {
+    "full": 3,
+    "zero": 0,
+    "negative": 0,
+    "partial": []
+   }
+  },
+  {
+   "id": "2017_P2_Physics_Q10",
+   "source": "pyq",
+   "exam": "JEE Advanced",
+   "year": 2017,
+   "paper": 2,
+   "type": "multi_correct",
+   "concepts": [
+    "flux",
+    "gauss"
+   ],
+   "question": "A point charge $+Q$ is placed just outside an imaginary hemispherical surface of radius $R$ as shown in the figure. Which of the following statements is/are correct?",
+   "options": [
+    {
+     "label": "A",
+     "text": "The electric flux passing through the curved surface of the hemisphere is $-\\frac{Q}{2\\varepsilon_0} \\left(1 - \\frac{1}{\\sqrt{2}}\\right)$"
+    },
+    {
+     "label": "B",
+     "text": "Total flux through the curved and the flat surfaces is $\\frac{Q}{\\varepsilon_0}$"
+    },
+    {
+     "label": "C",
+     "text": "The component of the electric field normal to the flat surface is constant over the surface"
+    },
+    {
+     "label": "D",
+     "text": "The circumference of the flat surface is an equipotential"
+    }
+   ],
+   "images": [
+    "img/charges-fields/2017_P2_Physics_Q10_0.jpg"
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A",
+     "D"
+    ]
+   },
+   "marking": {
+    "full": 4,
+    "zero": 0,
+    "negative": -2,
+    "partial": [
+     {
+      "marks": 1,
+      "condition": "For darkening a bubble corresponding to each correct option, provided NO incorrect option is darkened"
+     }
+    ]
+   }
+  },
+  {
+   "id": "NEET_2024_Q20",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2024,
+   "type": "single_correct",
+   "concepts": [
+    "charge"
+   ],
+   "question": "A metal cube of side 5 cm is charged with \\( 6 \\mu \\mathrm{C} \\). The surface charge density on the cube is",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( 0.125 \\times 10^{-3} \\mathrm{C} \\mathrm{m}^{-2} \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( 0.25 \\times 10^{-3} \\mathrm{C} \\mathrm{m}^{-2} \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( 4 \\times 10^{-3} \\mathrm{C} \\mathrm{m}^{-2} \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( 0.4 \\times 10^{-3} \\mathrm{C} \\mathrm{m}^{-2} \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2023_Q2",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2023,
+   "type": "single_correct",
+   "concepts": [
+    "torque"
+   ],
+   "question": "An electric dipole is placed at an angle of \\( 30 ^ { \\circ } \\) with an electric field of intensity \\( 2 \\times 10 ^ { 5 } \\mathrm {~N} \\mathrm { C } ^ { - 1 } \\). It experiences a torque equal to 4 Nm . Calculate the magnitude of charge on the dipole, if the dipole length is 2 cm .",
+   "options": [
+    {
+     "label": "1",
+     "text": "2 mC"
+    },
+    {
+     "label": "2",
+     "text": "8 mC"
+    },
+    {
+     "label": "3",
+     "text": "6 mC"
+    },
+    {
+     "label": "4",
+     "text": "4 mC"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2022_Q42",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2022,
+   "type": "single_correct",
+   "concepts": [
+    "dipole"
+   ],
+   "question": "Two point charges - q and + q are placed at a distance of L , as shown in the figure  The magnitude of electric field intensity at a distance \\( R \\) ( \\( \\mathrm { R } \\gg \\mathrm { L } \\) ) varies as",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( \\frac { 1 } { \\mathrm { R } ^ { 6 } } \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( \\frac { 1 } { \\mathrm { R } ^ { 2 } } \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\frac { 1 } { \\mathrm { R } ^ { 3 } } \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\frac { 1 } { \\mathrm { R } ^ { 4 } } \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2020_Q151",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2020,
+   "type": "single_correct",
+   "concepts": [
+    "gaussapps"
+   ],
+   "question": "A spherical conductor of radius 10 cm has a charge of \\( 3.2 \\times 10 ^ { - 7 } \\mathrm { C } \\) distributed uniformly. What is the magnitude of electric field at a point 15 cm from the centre of the sphere? \\[ \\left( \\frac { 1 } { 4 \\pi \\epsilon _ { 0 } } = 9 \\times 10 ^ { 9 } \\mathrm {~N} \\mathrm {~m} ^ { 2 } / \\mathrm { C } ^ { 2 } \\right) \\]",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( 1.28 \\times 10 ^ { 4 } \\mathrm {~N} / \\mathrm { C } \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( 1.28 \\times 10 ^ { 5 } \\mathrm {~N} / \\mathrm { C } \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( 1.28 \\times 10 ^ { 6 } \\mathrm {~N} / \\mathrm { C } \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( 1.28 \\times 10 ^ { 7 } \\mathrm {~N} / \\mathrm { C } \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2019_Q25",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2019,
+   "type": "single_correct",
+   "concepts": [
+    "gaussapps"
+   ],
+   "question": "A hollow metal sphere of radius \\( R \\) is uniformly charged. The electric field due to the sphere at a distance \\( r \\) from the centre:",
+   "options": [
+    {
+     "label": "1",
+     "text": "increases as \\( r \\) increases for \\( r < R \\) and for \\( r > R \\)"
+    },
+    {
+     "label": "2",
+     "text": "zero as \\( r \\) increases for \\( r < R \\), decreases as \\( r \\) increases for \\( r > R \\)"
+    },
+    {
+     "label": "3",
+     "text": "zero as \\( r \\) increases for \\( r < R \\), increases as increases for \\( r > R \\)"
+    },
+    {
+     "label": "4",
+     "text": "decreases as \\( r \\) increases for \\( r < R \\) and for \\( r > R \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2019_Q36",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2019,
+   "type": "single_correct",
+   "concepts": [
+    "superposition",
+    "gaussapps"
+   ],
+   "question": "Two parallel infinite line charges with linear charge densities \\( + \\lambda \\mathrm { C } / \\mathrm { m } \\) and \\( - \\lambda \\mathrm { C } / \\mathrm { m } \\) are placed at a distance of \\( 2 R \\) in free space. What is the electric field mid-way between the two line charges?",
+   "options": [
+    {
+     "label": "1",
+     "text": "zero"
+    },
+    {
+     "label": "2",
+     "text": "\\( \\frac { 2 \\lambda } { \\pi \\epsilon _ { 0 } R } N/ C \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\frac { \\lambda } { \\pi \\epsilon _ { 0 } R } \\mathrm {~N} / \\mathrm { C } \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\frac { \\lambda } { 2 \\pi \\epsilon _ { 0 } R } N / C \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2019_Q37",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2019,
+   "type": "single_correct",
+   "concepts": [
+    "charge",
+    "coulomb"
+   ],
+   "question": "Two point charges \\( A \\) and \\( B \\), having charges \\( + Q \\) and \\( - Q \\) respectively, are placed at certain distance apart and force acting between them is F. If \\( 25 \\% \\) charge of \\( A \\) is transferred to \\( B \\), then force between the charges becomes:",
+   "options": [
+    {
+     "label": "1",
+     "text": "F"
+    },
+    {
+     "label": "2",
+     "text": "\\( \\frac { 9 \\mathrm {~F} } { 16 } \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( \\frac { 16 \\mathrm {~F} } { 9 } \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( \\frac { 4 \\mathrm {~F} } { 3 } \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2018_Q22",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2018,
+   "type": "single_correct",
+   "concepts": [
+    "field"
+   ],
+   "question": "An electron falls from rest through a vertical distance \\( h \\) in a uniform and vertically upward directed electric field \\( E \\). The direction of electric field is now reversed, keeping its magnitude the same. A proton is allowed to fall from rest in it through the same vertical distance \\( h \\). The time of fall of the electron, in comparison to the time of fall of the proton is",
+   "options": [
+    {
+     "label": "1",
+     "text": "10 times greater"
+    },
+    {
+     "label": "2",
+     "text": "5 times greater"
+    },
+    {
+     "label": "3",
+     "text": "smaller"
+    },
+    {
+     "label": "4",
+     "text": "equal"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "NEET_2017_Q108",
+   "source": "pyq",
+   "exam": "NEET",
+   "year": 2017,
+   "type": "single_correct",
+   "concepts": [
+    "charge",
+    "coulomb"
+   ],
+   "question": "Suppose the charge of a proton and an electron differ slightly. One of them is -e, the other is (\\( \\mathrm{e} + \\Delta\\mathrm{e} \\)). If the net of electrostatic force and gravitational force between two hydrogen atoms placed at a distanced (much greater than atomic size) apart is zero, then \\( \\Delta\\mathrm{e} \\) is of the order of [Given mass of hydrogen \\( \\mathrm{m}_{\\mathrm{h}} = 1.67 \\times 10^{-27} \\mathrm{~kg} \\) ]",
+   "options": [
+    {
+     "label": "1",
+     "text": "\\( 10^{-20} \\mathrm{C} \\)"
+    },
+    {
+     "label": "2",
+     "text": "\\( 10^{-23} \\mathrm{C} \\)"
+    },
+    {
+     "label": "3",
+     "text": "\\( 10^{-37} \\mathrm{C} \\)"
+    },
+    {
+     "label": "4",
+     "text": "\\( 10^{-47} \\mathrm{C} \\)"
+    }
+   ],
+   "images": [],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "PR-CF-01",
+   "type": "single_correct",
+   "concepts": [
+    "charge"
+   ],
+   "question": "Which of these can be the charge on an isolated body? ($e = 1.6\\times10^{-19}$ C)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2.4\\times10^{-19}$ C"
+    },
+    {
+     "label": "B",
+     "text": "$0.8\\times10^{-19}$ C"
+    },
+    {
+     "label": "C",
+     "text": "$4.8\\times10^{-19}$ C"
+    },
+    {
+     "label": "D",
+     "text": "$1.0\\times10^{-19}$ C"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$q$ must be $ne$ with $n$ an integer. $4.8\\times10^{-19}/1.6\\times10^{-19} = 3$; the others give 1.5, 0.5 and 0.625.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-02",
+   "type": "numerical",
+   "concepts": [
+    "charge"
+   ],
+   "question": "A body has a charge of $-3.2\\ \\mu$C. How many extra electrons does it carry, in units of $10^{13}$? ($e = 1.6\\times10^{-19}$ C)",
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "solution": "$n = q/e = 3.2\\times10^{-6}/1.6\\times10^{-19} = 2\\times10^{13}$.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-CF-03",
+   "type": "single_correct",
+   "concepts": [
+    "coulomb"
+   ],
+   "question": "Both charges are doubled and their separation is also doubled. The Coulomb force becomes",
+   "options": [
+    {
+     "label": "A",
+     "text": "$F/4$"
+    },
+    {
+     "label": "B",
+     "text": "$F$"
+    },
+    {
+     "label": "C",
+     "text": "$2F$"
+    },
+    {
+     "label": "D",
+     "text": "$4F$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "$F \\propto q_1q_2/r^2$: the numerator grows 4 times and so does $r^2$, so $F$ is unchanged.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-04",
+   "type": "single_correct",
+   "concepts": [
+    "coulomb"
+   ],
+   "question": "For an electron and a proton at any separation, the ratio of electric to gravitational force is of the order of",
+   "options": [
+    {
+     "label": "A",
+     "text": "$10^{19}$"
+    },
+    {
+     "label": "B",
+     "text": "$10^{29}$"
+    },
+    {
+     "label": "C",
+     "text": "$10^{39}$"
+    },
+    {
+     "label": "D",
+     "text": "$10^{49}$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$ke^2/(Gm_em_p) = (9\\times10^9)(1.6\\times10^{-19})^2 / (6.67\\times10^{-11}\\cdot 9.1\\times10^{-31}\\cdot 1.67\\times10^{-27}) \\approx 2.3\\times10^{39}$. The distance cancels.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-05",
+   "type": "single_correct",
+   "concepts": [
+    "superposition"
+   ],
+   "question": "Four equal charges $q$ sit at the corners of a square, and a charge $Q$ is at the centre. One corner charge is removed. The force on $Q$ is now",
+   "options": [
+    {
+     "label": "A",
+     "text": "zero"
+    },
+    {
+     "label": "B",
+     "text": "the force the removed charge exerted, in the same direction"
+    },
+    {
+     "label": "C",
+     "text": "the force the removed charge exerted, in the opposite direction"
+    },
+    {
+     "label": "D",
+     "text": "three times the force of one charge"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "With all four, the net force is zero: $\\vec F_1 + \\vec F_2 + \\vec F_3 + \\vec F_4 = 0$. So $\\vec F_2 + \\vec F_3 + \\vec F_4 = -\\vec F_1$.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-06",
+   "type": "numerical",
+   "concepts": [
+    "superposition"
+   ],
+   "question": "A charge $q$ is at $x = 0$ and a charge $4q$ is at $x = 3$ m. At what $x$ (in m) does a third charge feel no net force?",
+   "answer": {
+    "kind": "number",
+    "value": 1
+   },
+   "solution": "Between them, $kq/x^2 = k(4q)/(3-x)^2 \\Rightarrow 3 - x = 2x \\Rightarrow x = 1$ m.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-CF-07",
+   "type": "numerical",
+   "concepts": [
+    "field"
+   ],
+   "question": "Find the field magnitude 30 cm from a point charge of $2\\ \\mu$C, in units of $10^5$ N/C. ($k = 9\\times10^9$ SI)",
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "solution": "$E = kq/r^2 = 9\\times10^9 \\times 2\\times10^{-6}/0.09 = 2\\times10^5$ N/C.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-CF-08",
+   "type": "single_correct",
+   "concepts": [
+    "field"
+   ],
+   "question": "An electron and a proton are released in the same uniform field. Compared with the proton, the electron's acceleration is",
+   "options": [
+    {
+     "label": "A",
+     "text": "the same"
+    },
+    {
+     "label": "B",
+     "text": "larger, in the same direction"
+    },
+    {
+     "label": "C",
+     "text": "larger, in the opposite direction"
+    },
+    {
+     "label": "D",
+     "text": "smaller, in the opposite direction"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "Same force size $eE$, opposite directions; $a = eE/m$ and $m_e \\ll m_p$, so the electron's acceleration is about 1836 times larger and opposite.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-09",
+   "type": "numerical",
+   "concepts": [
+    "flux"
+   ],
+   "question": "A uniform field $E = 2\\times10^3$ N/C passes through a flat area of 0.05 m² whose normal makes 60° with the field. Find the flux in N m²/C.",
+   "answer": {
+    "kind": "number",
+    "value": 50
+   },
+   "solution": "$\\Phi = EA\\cos\\theta = 2000 \\times 0.05 \\times 0.5 = 50$ N m²/C.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-CF-10",
+   "type": "single_correct",
+   "concepts": [
+    "flux"
+   ],
+   "question": "Two electric field lines never cross because",
+   "options": [
+    {
+     "label": "A",
+     "text": "field lines repel each other"
+    },
+    {
+     "label": "B",
+     "text": "at the crossing point $\\vec E$ would have two directions"
+    },
+    {
+     "label": "C",
+     "text": "charges cannot sit on field lines"
+    },
+    {
+     "label": "D",
+     "text": "the field is zero where they meet"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "A field line's tangent gives the direction of $\\vec E$, which is unique at every point.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-11",
+   "type": "single_correct",
+   "concepts": [
+    "dipole"
+   ],
+   "question": "The distance from a short dipole, measured along its axis, is doubled. The field becomes",
+   "options": [
+    {
+     "label": "A",
+     "text": "$E/2$"
+    },
+    {
+     "label": "B",
+     "text": "$E/4$"
+    },
+    {
+     "label": "C",
+     "text": "$E/8$"
+    },
+    {
+     "label": "D",
+     "text": "$E/16$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$E_{\\text{axis}} = 2kp/r^3$, so doubling $r$ divides $E$ by 8.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-12",
+   "type": "numerical",
+   "concepts": [
+    "dipole"
+   ],
+   "question": "For a short dipole, find the ratio of the axial field to the equatorial field at the same distance $r$.",
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "solution": "$E_{\\text{axis}} = 2kp/r^3$ and $E_{\\text{eq}} = kp/r^3$, so the ratio is 2.",
+   "source": "practice",
+   "exam": "Practice",
+   "options": [],
+   "images": []
+  },
+  {
+   "id": "PR-CF-13",
+   "type": "single_correct",
+   "concepts": [
+    "torque"
+   ],
+   "question": "A dipole in a uniform field is in stable equilibrium when the angle between $\\vec p$ and $\\vec E$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "0°"
+    },
+    {
+     "label": "B",
+     "text": "45°"
+    },
+    {
+     "label": "C",
+     "text": "90°"
+    },
+    {
+     "label": "D",
+     "text": "180°"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "$\\tau = pE\\sin\\theta$ vanishes at 0° and 180°. At 0°, a small twist produces a torque back towards $\\vec E$: stable. At 180° it pushes further away: unstable.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-14",
+   "type": "single_correct",
+   "concepts": [
+    "gauss"
+   ],
+   "question": "A charge $q$ sits at the centre of a cube. The flux through one face is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$q/\\varepsilon_0$"
+    },
+    {
+     "label": "B",
+     "text": "$q/(4\\varepsilon_0)$"
+    },
+    {
+     "label": "C",
+     "text": "$q/(6\\varepsilon_0)$"
+    },
+    {
+     "label": "D",
+     "text": "$q/(8\\varepsilon_0)$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "Total flux $q/\\varepsilon_0$ (Gauss), shared equally among 6 identical faces by symmetry.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-15",
+   "type": "single_correct",
+   "concepts": [
+    "gauss"
+   ],
+   "question": "A charge sits just outside a closed surface. The net flux through the surface is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$q/\\varepsilon_0$"
+    },
+    {
+     "label": "B",
+     "text": "$q/(2\\varepsilon_0)$"
+    },
+    {
+     "label": "C",
+     "text": "zero"
+    },
+    {
+     "label": "D",
+     "text": "$-q/\\varepsilon_0$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$q_{\\text{enc}} = 0$: every field line that enters also leaves.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-16",
+   "type": "single_correct",
+   "concepts": [
+    "gaussapps"
+   ],
+   "question": "Inside a uniformly charged thin spherical shell, the field",
+   "options": [
+    {
+     "label": "A",
+     "text": "is zero everywhere"
+    },
+    {
+     "label": "B",
+     "text": "is largest at the centre"
+    },
+    {
+     "label": "C",
+     "text": "grows linearly with $r$"
+    },
+    {
+     "label": "D",
+     "text": "equals its value just outside"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "A Gaussian sphere inside encloses no charge, and by symmetry $E$ is the same all over it, so $E = 0$.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  },
+  {
+   "id": "PR-CF-17",
+   "type": "single_correct",
+   "concepts": [
+    "gaussapps",
+    "superposition"
+   ],
+   "question": "Two large parallel sheets carry $+\\sigma$ and $-\\sigma$. The field between them and outside them is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\sigma/\\varepsilon_0$ between, 0 outside"
+    },
+    {
+     "label": "B",
+     "text": "$\\sigma/(2\\varepsilon_0)$ everywhere"
+    },
+    {
+     "label": "C",
+     "text": "0 between, $\\sigma/\\varepsilon_0$ outside"
+    },
+    {
+     "label": "D",
+     "text": "$\\sigma/\\varepsilon_0$ everywhere"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "Each sheet gives $\\sigma/(2\\varepsilon_0)$. Between, the two fields point the same way and add; outside they point opposite ways and cancel.",
+   "source": "practice",
+   "exam": "Practice",
+   "images": []
+  }
+ ],
+ "sources": [
+  {
+   "dataset": "propar2750/jee-advanced",
+   "license": "MIT",
+   "url": "https://huggingface.co/datasets/propar2750/jee-advanced"
+  },
+  {
+   "dataset": "dipikakhullar/neet",
+   "license": "MIT",
+   "url": "https://huggingface.co/datasets/dipikakhullar/neet"
+  }
+ ]
+}

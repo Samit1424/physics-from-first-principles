@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture notes · Electric Charges &amp; Fields · Physics from First Principles</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/notes.css">
+  <script defer src="js/notes.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Physics from First Principles</div>
+  <h1>Electric Charges &amp; Fields: Lecture notes</h1>
+  <p class="sub">Class 12 · Chapter 1 · JEE Main, JEE Advanced, NEET</p>
+  <nav class="tabs">
+    <a class="navlink" href="./?chapter=charges-fields">Concepts &amp; practice</a>
+    <a class="navlink active" href="notes-charges-fields.html">Lecture notes</a>
+    <a class="navlink" href="handbook-charges-fields.html">Handbook</a>
+  </nav>
+</header>
+
+<main class="notes">
+  <button class="btn small print-btn">Print / save as PDF</button>
+  <p class="lead">Every formula here is <span class="c-def">derived</span>, then <span class="c-warn">broken</span>: where it fails is where the exam traps are.</p>
+  <div class="legend">
+    <span class="c-def">■ Definition</span><span class="c-key">■ Key result</span><span class="c-eg">■ Worked example</span><span class="c-warn">■ Break it / careful</span><span class="c-tip">■ Exam tip</span>
+  </div>
+  <ol class="toc">
+    <li><a href="#charge">Electric charge</a></li>
+    <li><a href="#coulomb">Coulomb's law</a></li>
+    <li><a href="#superposition">Forces between multiple charges</a></li>
+    <li><a href="#field">Electric field</a></li>
+    <li><a href="#flux">Field lines and electric flux</a></li>
+    <li><a href="#dipole">Electric dipole</a></li>
+    <li><a href="#torque">Dipole in a uniform field</a></li>
+    <li><a href="#gauss">Gauss's law</a></li>
+    <li><a href="#gaussapps">Applications of Gauss's law</a></li>
+  </ol>
+
+  <!-- 1 -->
+  <section data-unlock="2026-12-16T06:00:00+05:30" data-label="Part 1, Electric charge">
+  <h2 id="charge"><span class="n">1</span>Electric charge</h2>
+  <div class="box def"><b>Definition</b>
+    Charge is the property that makes bodies push or pull each other electrically. Two kinds: <span class="c-def">positive</span> and <span class="c-def">negative</span>. Like charges repel, unlike charges attract. SI unit: coulomb (C).
+  </div>
+  <p>Rubbing glass with silk does not create charge: electrons move from the glass to the silk. The glass is left positive, the silk equally negative.</p>
+  <div class="box key"><b>Key result: three properties</b>
+    <ul>
+      <li><span class="c-key">Quantised</span>: $q = ne$, $n = 0, \pm1, \pm2, \dots$, $e = 1.6\times10^{-19}$ C.</li>
+      <li><span class="c-key">Conserved</span>: the total charge of an isolated system never changes.</li>
+      <li><span class="c-key">Additive</span>: $q = q_1 + q_2 + \dots$, adding with signs, like any scalar.</li>
+    </ul>
+  </div>
+  <div class="box eg"><b>Worked example (NCERT)</b>
+    $10^9$ electrons cross per second. Time to transfer 1 C? $n = 1/(1.6\times10^{-19}) = 6.25\times10^{18}$, so $t = 6.25\times10^{9}$ s ≈ <span class="c-eg">198 years</span>.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    $1\,\mu$C is $6.25\times10^{12}$ electrons, so at ordinary scales charge behaves as continuous. Quarks carry $+\tfrac23e$ and $-\tfrac13e$, but no quark has been isolated: every free charge is a whole number of $e$.
+  </div>
+  <div class="box tip"><b>Exam tip</b> Conductors let charges move; insulators don't. Charging by induction gives the near side the opposite charge. Mass changes slightly on charging: a negatively charged body has gained electrons.</div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=Uy_gBCogxyE&amp;t=24s" data-release="2026-12-16T06:00:00+05:30">Part 1, Electric charge</a> · <a href="./?chapter=charges-fields&amp;concept=charge">Practise this concept</a></p>
+  </section>
+
+  <!-- 2 -->
+  <section data-unlock="2026-12-16T06:00:00+05:30" data-label="Part 1, Coulomb's law">
+  <h2 id="coulomb"><span class="n">2</span>Coulomb's law</h2>
+  <div class="box key"><b>Key result</b>
+    $$\vec F_{21} = \frac{1}{4\pi\varepsilon_0}\,\frac{q_1 q_2}{r_{21}^2}\,\hat r_{21},\qquad \frac{1}{4\pi\varepsilon_0} = 9\times10^{9}\ \text{N m}^2\text{C}^{-2}$$
+    $\varepsilon_0 = 8.854\times10^{-12}\ \text{C}^2\text{N}^{-1}\text{m}^{-2}$. $\vec F_{12} = -\vec F_{21}$ (Newton's third law).
+  </div>
+  <p>The sign of $q_1q_2$ does the work: positive means $\vec F_{21}$ points away from charge 1 (repulsion); negative means towards it (attraction).</p>
+  <div class="box key"><b>Electric vs gravity</b>
+    For an electron and a proton, $\dfrac{F_e}{F_g} = \dfrac{ke^2}{Gm_em_p} \approx 2.3\times10^{39}$, independent of distance.
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2019)</b>
+    $+Q$ and $-Q$ attract with force $F$. Move 25% of A's charge to B: $q_A = \tfrac34Q$, $q_B = -\tfrac34Q$ (conservation). $F' = \tfrac{9}{16}F$, option (2).
+  </div>
+  <div class="box warn"><b>Break it</b>
+    Coulomb's law is for <span class="c-warn">point charges at rest</span>. Two charged metal spheres close together redistribute their charge (like charges to the far sides), so the force is not $kQ_1Q_2/d^2$ with $d$ the centre distance. Moving charges also feel magnetic forces.
+  </div>
+  <div class="box tip"><b>Exam tip</b> In a medium of dielectric constant $K$, the force falls to $F/K$. Two identical conducting spheres that touch share their total charge equally.</div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=Uy_gBCogxyE&amp;t=195s" data-release="2026-12-16T06:00:00+05:30">Part 1, Coulomb's law</a> · <a href="./?chapter=charges-fields&amp;concept=coulomb">Practise this concept</a></p>
+  </section>
+
+  <!-- 3 -->
+  <section data-unlock="2026-12-16T06:00:00+05:30" data-label="Part 1, Forces between multiple charges">
+  <h2 id="superposition"><span class="n">3</span>Forces between multiple charges</h2>
+  <div class="box key"><b>Principle of superposition</b>
+    $$\vec F_1 = \vec F_{12} + \vec F_{13} + \dots + \vec F_{1n}$$
+    Each pair acts as if the others were absent. Add the forces <span class="c-key">as vectors</span>.
+  </div>
+  <div class="box eg"><b>Worked example (NCERT)</b>
+    Equal charges $q$ at the corners of an equilateral triangle of side $l$; $Q$ at the centroid. Each corner is $l/\sqrt3$ away, so each force is $3kQq/l^2$; three equal vectors $120^\circ$ apart give <span class="c-eg">$\vec F_{\text{net}} = 0$</span>.
+  </div>
+  <div class="box tip"><b>Exam tip</b> Symmetric arrangement, net force zero: remove one charge and the net force equals minus that charge's force. A third charge in equilibrium between $q$ and $4q$ sits at one third of the gap from $q$.</div>
+  <div class="box warn"><b>Break it</b>
+    Superposition assumes the charges stay put. Bring a charge near a conductor and the conductor's charges move: work out the new arrangement first, then add.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=Uy_gBCogxyE&amp;t=414s" data-release="2026-12-16T06:00:00+05:30">Part 1, Forces between multiple charges</a> · <a href="./?chapter=charges-fields&amp;concept=superposition">Practise this concept</a></p>
+  </section>
+
+  <!-- 4 -->
+  <section data-unlock="2026-12-16T06:00:00+05:30" data-label="Part 1, Electric field">
+  <h2 id="field"><span class="n">4</span>Electric field</h2>
+  <div class="box def"><b>Definition</b>
+    $$\vec E = \lim_{q_0\to0}\frac{\vec F}{q_0}\qquad (\text{N C}^{-1})$$
+    The force on any charge $q$ placed there is $\vec F = q\vec E$.
+  </div>
+  <div class="box key"><b>Key result</b>
+    Point charge: $\vec E = k\dfrac{Q}{r^2}\hat r$ (outward for $Q>0$). System: $\vec E = \sum_i k\dfrac{q_i}{r_i^2}\hat r_i$.
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2018)</b>
+    Electron and proton each fall $h$ from rest under $eE$. $t = \sqrt{2hm/(eE)} \propto \sqrt m$, so the electron takes <span class="c-eg">less time</span>: option (3).
+  </div>
+  <div class="box warn"><b>Break it</b>
+    The limit $q_0\to0$ matters: a big test charge pushes the source charges around and measures a disturbed field. At $r\to0$ the point-charge formula diverges: a true point charge is an idealisation.
+  </div>
+  <div class="box tip"><b>Exam tip</b> In a uniform field a charge moves like a projectile under gravity, with $\vec a = q\vec E/m$. Same field, opposite charges: equal and opposite forces, but the electron's acceleration is ~1836× the proton's.</div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=Uy_gBCogxyE&amp;t=544s" data-release="2026-12-16T06:00:00+05:30">Part 1, Electric field</a> · <a href="./?chapter=charges-fields&amp;concept=field">Practise this concept</a></p>
+  </section>
+
+  <!-- 5 -->
+  <section data-unlock="2026-12-16T06:00:00+05:30" data-label="Part 1, Field lines and electric flux">
+  <h2 id="flux"><span class="n">5</span>Field lines and electric flux</h2>
+  <h3>Field lines</h3>
+  <ul>
+    <li>Start on positive charges, end on negative charges (or at infinity).</li>
+    <li>Never cross: at a crossing $\vec E$ would point two ways.</li>
+    <li>Crowded lines mean a strong field. Electrostatic field lines never form closed loops.</li>
+  </ul>
+  <div class="box def"><b>Definition</b>
+    $$\Delta\Phi = \vec E\cdot\Delta\vec S = E\,\Delta S\cos\theta\qquad(\text{N m}^2\text{C}^{-1})$$
+    $\Delta\vec S$ points along the normal; for a closed surface, outward.
+  </div>
+  <div class="box eg"><b>Worked example (NCERT 1.14)</b>
+    $E = 3\times10^3\,\hat i$ N/C through a 10 cm square: parallel to the yz plane, $\Phi = 3\times10^3\times10^{-2} = 30$; normal at $60^\circ$ to x, $\Phi = 15$ N m²/C.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    In 3D, $N$ lines cross a sphere of area $4\pi r^2$: density $\propto 1/r^2$, exactly Coulomb's law. On a flat drawing they cross a circle $2\pi r$: density $\propto 1/r$. The line picture is honest only because the law is inverse square in three dimensions.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=Uy_gBCogxyE&amp;t=667s" data-release="2026-12-16T06:00:00+05:30">Part 1, Field lines and electric flux</a> · <a href="./?chapter=charges-fields&amp;concept=flux">Practise this concept</a></p>
+  </section>
+
+  <!-- 6 -->
+  <section data-unlock="2026-12-16T18:00:00+05:30" data-label="Part 2, Electric dipole">
+  <h2 id="dipole"><span class="n">6</span>Electric dipole</h2>
+  <div class="box def"><b>Definition</b>
+    $-q$ and $+q$ a distance $2a$ apart. Dipole moment $\vec p = q(2a)$, pointing from $-q$ to $+q$ (C m).
+  </div>
+  <h3>Field on the axis</h3>
+  <p>At distance $r$ from the centre: $E = kq\left[\dfrac{1}{(r-a)^2} - \dfrac{1}{(r+a)^2}\right] = \dfrac{4kqar}{(r^2-a^2)^2}$.</p>
+  <div class="box key"><b>Key result ($r\gg a$)</b>
+    $$\vec E_{\text{axis}} = \frac{2k\vec p}{r^3},\qquad \vec E_{\text{equator}} = -\frac{k\vec p}{r^3}$$
+    The net charge is zero, so the $1/r^2$ parts cancel; the dipole field falls as $1/r^3$.
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2022)</b> $-q$ and $+q$ a distance $L$ apart, field at $R\gg L$: $\propto 1/R^3$, option (3).</div>
+  <div class="box warn"><b>Break it</b>
+    $E_{\text{exact}}/E_{\text{approx}} = r^4/(r^2-a^2)^2$: 1.02 at $r = 10a$, but 1.78 at $r = 2a$. Close to the dipole use the exact form.
+  </div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=AH-TA5ELvr8&amp;t=24s" data-release="2026-12-16T18:00:00+05:30">Part 2, Electric dipole</a> · <a href="./?chapter=charges-fields&amp;concept=dipole">Practise this concept</a></p>
+  </section>
+
+  <!-- 7 -->
+  <section data-unlock="2026-12-16T18:00:00+05:30" data-label="Part 2, Dipole in a uniform field">
+  <h2 id="torque"><span class="n">7</span>Dipole in a uniform field</h2>
+  <div class="box key"><b>Key result</b>
+    In a uniform field: $\vec F_{\text{net}} = q\vec E - q\vec E = 0$, but
+    $$\vec\tau = \vec p\times\vec E,\qquad \tau = pE\sin\theta$$
+    The torque turns $\vec p$ towards $\vec E$. $\theta = 0$: stable equilibrium. $\theta = 180^\circ$: unstable.
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2023)</b>
+    $\tau = 4$ N m at $30^\circ$ in $2\times10^5$ N/C, length 2 cm: $4 = q(0.02)(2\times10^5)(\tfrac12)$, so $q = 2$ mC, option (1).
+  </div>
+  <div class="box warn"><b>Break it</b>
+    In a <span class="c-warn">non-uniform</span> field the two ends feel different forces, so there is a net force too. That is why a charged comb picks up paper: it induces a dipole in the paper, and the near end sits in the stronger field.
+  </div>
+  <div class="box tip"><b>Exam tip</b> A dipole aligned with a non-uniform field is pulled towards the stronger field; anti-aligned, it is pushed away.</div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=AH-TA5ELvr8&amp;t=267s" data-release="2026-12-16T18:00:00+05:30">Part 2, Dipole in a uniform field</a> · <a href="./?chapter=charges-fields&amp;concept=torque">Practise this concept</a></p>
+  </section>
+
+  <!-- 8 -->
+  <section data-unlock="2026-12-16T18:00:00+05:30" data-label="Part 2, Gauss's law">
+  <h2 id="gauss"><span class="n">8</span>Gauss's law</h2>
+  <h3>From a sphere</h3>
+  <p>Charge $q$ at the centre of a sphere: $E = \dfrac{q}{4\pi\varepsilon_0r^2}$, normal to the surface, so $\Phi = E\cdot4\pi r^2 = q/\varepsilon_0$. The radius cancels: every enclosing surface catches the same field lines.</p>
+  <div class="box key"><b>Gauss's law</b>
+    $$\oint\vec E\cdot d\vec S = \frac{q_{\text{enc}}}{\varepsilon_0}$$
+    Charges outside contribute zero net flux (but they do change $\vec E$ on the surface). Continuous charge: $q_{\text{enc}} = \int\lambda\,dl$, $\int\sigma\,dS$ or $\int\rho\,dV$.
+  </div>
+  <div class="box eg"><b>Worked example (JEE Advanced 2022)</b>
+    $q$ at the centre of the base shared by a hemisphere and an inverted cone. $q$ lies in the plane of the base, so half its flux goes each way: $\Phi_{\text{cone}} = \dfrac{q}{2\varepsilon_0} = \dfrac{3q}{6\varepsilon_0}$, <span class="c-eg">$n = 3$</span>.
+  </div>
+  <div class="box warn"><b>Break it</b>
+    Gauss's law is always true, but it yields $E$ only when symmetry makes $E$ constant on the surface. For a charge at a cube's centre, each face gets $q/6\varepsilon_0$, yet $E$ varies across the face.
+  </div>
+  <div class="box tip"><b>Exam tip</b> Charge at a cube's corner: $q/(8\varepsilon_0)$ through the whole cube. Flux through a flat cap of half-angle $\alpha$: $\dfrac{q}{2\varepsilon_0}(1-\cos\alpha)$.</div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=AH-TA5ELvr8&amp;t=400s" data-release="2026-12-16T18:00:00+05:30">Part 2, Gauss's law</a> · <a href="./?chapter=charges-fields&amp;concept=gauss">Practise this concept</a></p>
+  </section>
+
+  <!-- 9 -->
+  <section data-unlock="2026-12-16T18:00:00+05:30" data-label="Part 2, Applications of Gauss's law">
+  <h2 id="gaussapps"><span class="n">9</span>Applications of Gauss's law</h2>
+  <div class="box key"><b>Key results</b>
+    <ul>
+      <li>Infinite line (cylinder): $E = \dfrac{\lambda}{2\pi\varepsilon_0 r}$.</li>
+      <li>Infinite sheet (pillbox): $E = \dfrac{\sigma}{2\varepsilon_0}$, independent of distance.</li>
+      <li>Two sheets $\pm\sigma$: $\sigma/\varepsilon_0$ between, 0 outside.</li>
+      <li>Spherical shell: $E = k\dfrac{q}{r^2}$ outside, $E = 0$ inside.</li>
+    </ul>
+  </div>
+  <div class="box eg"><b>Worked example (NEET 2019)</b>
+    Lines $\pm\lambda$ a distance $2R$ apart: each gives $\lambda/(2\pi\varepsilon_0R)$ at the midpoint, both pointing towards $-\lambda$, so $E = \dfrac{\lambda}{\pi\varepsilon_0R}$, option (3).
+  </div>
+  <div class="box warn"><b>Break it</b>
+    $\sigma/2\varepsilon_0$ needs an infinite sheet. A real sheet of size $L$ gives this only for $d\ll L$; for $d\gg L$ it looks like a point charge and $E\approx kQ/d^2$.
+  </div>
+  <div class="box tip"><b>Exam tip</b> Uniformly charged solid sphere: $E = \dfrac{kq\,r}{R^3}$ inside, $kq/r^2$ outside. Conductor: $E = 0$ inside, $E = \sigma/\varepsilon_0$ just outside its surface.</div>
+  <p class="links">▶ <a href="https://www.youtube.com/watch?v=AH-TA5ELvr8&amp;t=615s" data-release="2026-12-16T18:00:00+05:30">Part 2, Applications of Gauss's law</a> · <a href="./?chapter=charges-fields&amp;concept=gaussapps">Practise this concept</a></p>
+  </section>
+
+  <p class="muted" style="margin:40px 0">Next: the <a href="handbook-charges-fields.html">one-page handbook</a> with everything to remember and every trap to avoid.</p>
+</main>
+</body>
+</html>
