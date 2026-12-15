@@ -1,0 +1,676 @@
+{
+ "chapter": {
+  "class": 12,
+  "id": "charges-fields",
+  "ncert": "Class 12 Physics, Chapter 1 (Electric Charges and Fields)",
+  "title": "Electric Charges & Fields"
+ },
+ "concepts": [
+  {
+   "id": "charge",
+   "name": "Electric charge",
+   "blurb": "Charging by rubbing, quantisation q = ne, conservation and additivity.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "0:24",
+   "revise_label": "the three properties of charge",
+   "solved_in_video": {},
+   "start": 24
+  },
+  {
+   "id": "coulomb",
+   "name": "Coulomb's law",
+   "blurb": "Force between point charges, vector form, electric vs gravitational force.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "3:15",
+   "revise_label": "Coulomb's law and its vector form",
+   "solved_in_video": {
+    "NEET_2019_Q37": "5:37"
+   },
+   "start": 195
+  },
+  {
+   "id": "superposition",
+   "name": "Forces between multiple charges",
+   "blurb": "Superposition: add pairwise forces as vectors.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "6:54",
+   "revise_label": "the superposition principle",
+   "solved_in_video": {},
+   "start": 414
+  },
+  {
+   "id": "field",
+   "name": "Electric field",
+   "blurb": "E = F/q₀, field of a point charge and of a system of charges.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "9:04",
+   "revise_label": "the definition of E",
+   "solved_in_video": {
+    "NEET_2018_Q22": "9:54"
+   },
+   "start": 544
+  },
+  {
+   "id": "flux",
+   "name": "Field lines and electric flux",
+   "blurb": "Rules for field lines, flux ΔΦ = E·ΔS.",
+   "video": "Uy_gBCogxyE",
+   "release": "2026-12-16T06:00:00+05:30",
+   "revise_at": "11:07",
+   "revise_label": "the definition of flux",
+   "solved_in_video": {},
+   "start": 667
+  },
+  {
+   "id": "dipole",
+   "name": "Electric dipole",
+   "blurb": "Dipole moment, axial and equatorial fields, the 1/r³ fall-off.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "0:24",
+   "revise_label": "the axial field derivation",
+   "solved_in_video": {
+    "NEET_2022_Q42": "3:33"
+   },
+   "start": 24
+  },
+  {
+   "id": "torque",
+   "name": "Dipole in a uniform field",
+   "blurb": "Zero net force, torque τ = p × E, stable and unstable equilibrium.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "4:27",
+   "revise_label": "the torque derivation",
+   "solved_in_video": {
+    "NEET_2023_Q2": "5:36"
+   },
+   "start": 267
+  },
+  {
+   "id": "gauss",
+   "name": "Gauss's law",
+   "blurb": "Flux through a closed surface = q_enc/ε₀; continuous charge distributions.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "6:40",
+   "revise_label": "Gauss's law from a sphere",
+   "solved_in_video": {
+    "2022_P2_Physics_Q06": "8:59"
+   },
+   "start": 400
+  },
+  {
+   "id": "gaussapps",
+   "name": "Applications of Gauss's law",
+   "blurb": "Infinite line, infinite sheet, spherical shell.",
+   "video": "AH-TA5ELvr8",
+   "release": "2026-12-16T18:00:00+05:30",
+   "revise_at": "10:15",
+   "revise_label": "the line, sheet and shell fields",
+   "solved_in_video": {
+    "NEET_2019_Q36": "12:30"
+   },
+   "start": 615
+  }
+ ],
+ "pyq_jee_advanced": {
+  "dataset": "propar2750/jee-advanced",
+  "license": "MIT",
+  "tags": {
+   "2017_P2_Physics_Q10": [
+    "flux",
+    "gauss"
+   ],
+   "2018_P2_Physics_Q03": [
+    "gauss",
+    "gaussapps"
+   ],
+   "2018_P2_Physics_Q09": [
+    "field"
+   ],
+   "2019_P1_Physics_Q08": [
+    "gauss"
+   ],
+   "2020_P1_Physics_Q10": [
+    "field"
+   ],
+   "2020_P1_Physics_Q15": [
+    "dipole"
+   ],
+   "2020_P1_Physics_Q18": [
+    "gauss"
+   ],
+   "2022_P2_Physics_Q06": [
+    "flux",
+    "gauss"
+   ],
+   "2024_P1_Physics_Q01": [
+    "coulomb"
+   ],
+   "2024_P1_Physics_Q03": [
+    "coulomb"
+   ],
+   "2024_P2_Physics_Q05": [
+    "torque",
+    "gaussapps"
+   ],
+   "2024_P2_Physics_Q10": [
+    "flux"
+   ],
+   "2025_P2_Physics_Q07": [
+    "superposition",
+    "gaussapps"
+   ],
+   "2026_P2_Physics_Q08": [
+    "torque"
+   ]
+  }
+ },
+ "pyq_neet": {
+  "dataset": "dipikakhullar/neet",
+  "file": "en_huggingface_upload.json",
+  "license": "MIT",
+  "note": "Keys are '<year>_Q<question number>'. Answers checked by hand. NEET 2016 Q23 left out: the dataset's answer key is wrong (2 mC, not 8 mC). NEET 2021 Q1 left out: needs its figure.",
+  "tags": {
+   "2017_Q108": [
+    "charge",
+    "coulomb"
+   ],
+   "2018_Q22": [
+    "field"
+   ],
+   "2019_Q25": [
+    "gaussapps"
+   ],
+   "2019_Q36": [
+    "superposition",
+    "gaussapps"
+   ],
+   "2019_Q37": [
+    "charge",
+    "coulomb"
+   ],
+   "2020_Q151": [
+    "gaussapps"
+   ],
+   "2022_Q42": [
+    "dipole"
+   ],
+   "2023_Q2": [
+    "torque"
+   ],
+   "2024_Q20|metal cube": [
+    "charge"
+   ]
+  }
+ },
+ "practice": [
+  {
+   "id": "PR-CF-01",
+   "type": "single_correct",
+   "concepts": [
+    "charge"
+   ],
+   "question": "Which of these can be the charge on an isolated body? ($e = 1.6\\times10^{-19}$ C)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2.4\\times10^{-19}$ C"
+    },
+    {
+     "label": "B",
+     "text": "$0.8\\times10^{-19}$ C"
+    },
+    {
+     "label": "C",
+     "text": "$4.8\\times10^{-19}$ C"
+    },
+    {
+     "label": "D",
+     "text": "$1.0\\times10^{-19}$ C"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$q$ must be $ne$ with $n$ an integer. $4.8\\times10^{-19}/1.6\\times10^{-19} = 3$; the others give 1.5, 0.5 and 0.625."
+  },
+  {
+   "id": "PR-CF-02",
+   "type": "numerical",
+   "concepts": [
+    "charge"
+   ],
+   "question": "A body has a charge of $-3.2\\ \\mu$C. How many extra electrons does it carry, in units of $10^{13}$? ($e = 1.6\\times10^{-19}$ C)",
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "solution": "$n = q/e = 3.2\\times10^{-6}/1.6\\times10^{-19} = 2\\times10^{13}$."
+  },
+  {
+   "id": "PR-CF-03",
+   "type": "single_correct",
+   "concepts": [
+    "coulomb"
+   ],
+   "question": "Both charges are doubled and their separation is also doubled. The Coulomb force becomes",
+   "options": [
+    {
+     "label": "A",
+     "text": "$F/4$"
+    },
+    {
+     "label": "B",
+     "text": "$F$"
+    },
+    {
+     "label": "C",
+     "text": "$2F$"
+    },
+    {
+     "label": "D",
+     "text": "$4F$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "$F \\propto q_1q_2/r^2$: the numerator grows 4 times and so does $r^2$, so $F$ is unchanged."
+  },
+  {
+   "id": "PR-CF-04",
+   "type": "single_correct",
+   "concepts": [
+    "coulomb"
+   ],
+   "question": "For an electron and a proton at any separation, the ratio of electric to gravitational force is of the order of",
+   "options": [
+    {
+     "label": "A",
+     "text": "$10^{19}$"
+    },
+    {
+     "label": "B",
+     "text": "$10^{29}$"
+    },
+    {
+     "label": "C",
+     "text": "$10^{39}$"
+    },
+    {
+     "label": "D",
+     "text": "$10^{49}$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$ke^2/(Gm_em_p) = (9\\times10^9)(1.6\\times10^{-19})^2 / (6.67\\times10^{-11}\\cdot 9.1\\times10^{-31}\\cdot 1.67\\times10^{-27}) \\approx 2.3\\times10^{39}$. The distance cancels."
+  },
+  {
+   "id": "PR-CF-05",
+   "type": "single_correct",
+   "concepts": [
+    "superposition"
+   ],
+   "question": "Four equal charges $q$ sit at the corners of a square, and a charge $Q$ is at the centre. One corner charge is removed. The force on $Q$ is now",
+   "options": [
+    {
+     "label": "A",
+     "text": "zero"
+    },
+    {
+     "label": "B",
+     "text": "the force the removed charge exerted, in the same direction"
+    },
+    {
+     "label": "C",
+     "text": "the force the removed charge exerted, in the opposite direction"
+    },
+    {
+     "label": "D",
+     "text": "three times the force of one charge"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "With all four, the net force is zero: $\\vec F_1 + \\vec F_2 + \\vec F_3 + \\vec F_4 = 0$. So $\\vec F_2 + \\vec F_3 + \\vec F_4 = -\\vec F_1$."
+  },
+  {
+   "id": "PR-CF-06",
+   "type": "numerical",
+   "concepts": [
+    "superposition"
+   ],
+   "question": "A charge $q$ is at $x = 0$ and a charge $4q$ is at $x = 3$ m. At what $x$ (in m) does a third charge feel no net force?",
+   "answer": {
+    "kind": "number",
+    "value": 1
+   },
+   "solution": "Between them, $kq/x^2 = k(4q)/(3-x)^2 \\Rightarrow 3 - x = 2x \\Rightarrow x = 1$ m."
+  },
+  {
+   "id": "PR-CF-07",
+   "type": "numerical",
+   "concepts": [
+    "field"
+   ],
+   "question": "Find the field magnitude 30 cm from a point charge of $2\\ \\mu$C, in units of $10^5$ N/C. ($k = 9\\times10^9$ SI)",
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "solution": "$E = kq/r^2 = 9\\times10^9 \\times 2\\times10^{-6}/0.09 = 2\\times10^5$ N/C."
+  },
+  {
+   "id": "PR-CF-08",
+   "type": "single_correct",
+   "concepts": [
+    "field"
+   ],
+   "question": "An electron and a proton are released in the same uniform field. Compared with the proton, the electron's acceleration is",
+   "options": [
+    {
+     "label": "A",
+     "text": "the same"
+    },
+    {
+     "label": "B",
+     "text": "larger, in the same direction"
+    },
+    {
+     "label": "C",
+     "text": "larger, in the opposite direction"
+    },
+    {
+     "label": "D",
+     "text": "smaller, in the opposite direction"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "Same force size $eE$, opposite directions; $a = eE/m$ and $m_e \\ll m_p$, so the electron's acceleration is about 1836 times larger and opposite."
+  },
+  {
+   "id": "PR-CF-09",
+   "type": "numerical",
+   "concepts": [
+    "flux"
+   ],
+   "question": "A uniform field $E = 2\\times10^3$ N/C passes through a flat area of 0.05 m² whose normal makes 60° with the field. Find the flux in N m²/C.",
+   "answer": {
+    "kind": "number",
+    "value": 50
+   },
+   "solution": "$\\Phi = EA\\cos\\theta = 2000 \\times 0.05 \\times 0.5 = 50$ N m²/C."
+  },
+  {
+   "id": "PR-CF-10",
+   "type": "single_correct",
+   "concepts": [
+    "flux"
+   ],
+   "question": "Two electric field lines never cross because",
+   "options": [
+    {
+     "label": "A",
+     "text": "field lines repel each other"
+    },
+    {
+     "label": "B",
+     "text": "at the crossing point $\\vec E$ would have two directions"
+    },
+    {
+     "label": "C",
+     "text": "charges cannot sit on field lines"
+    },
+    {
+     "label": "D",
+     "text": "the field is zero where they meet"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "B"
+    ]
+   },
+   "solution": "A field line's tangent gives the direction of $\\vec E$, which is unique at every point."
+  },
+  {
+   "id": "PR-CF-11",
+   "type": "single_correct",
+   "concepts": [
+    "dipole"
+   ],
+   "question": "The distance from a short dipole, measured along its axis, is doubled. The field becomes",
+   "options": [
+    {
+     "label": "A",
+     "text": "$E/2$"
+    },
+    {
+     "label": "B",
+     "text": "$E/4$"
+    },
+    {
+     "label": "C",
+     "text": "$E/8$"
+    },
+    {
+     "label": "D",
+     "text": "$E/16$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$E_{\\text{axis}} = 2kp/r^3$, so doubling $r$ divides $E$ by 8."
+  },
+  {
+   "id": "PR-CF-12",
+   "type": "numerical",
+   "concepts": [
+    "dipole"
+   ],
+   "question": "For a short dipole, find the ratio of the axial field to the equatorial field at the same distance $r$.",
+   "answer": {
+    "kind": "number",
+    "value": 2
+   },
+   "solution": "$E_{\\text{axis}} = 2kp/r^3$ and $E_{\\text{eq}} = kp/r^3$, so the ratio is 2."
+  },
+  {
+   "id": "PR-CF-13",
+   "type": "single_correct",
+   "concepts": [
+    "torque"
+   ],
+   "question": "A dipole in a uniform field is in stable equilibrium when the angle between $\\vec p$ and $\\vec E$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "0°"
+    },
+    {
+     "label": "B",
+     "text": "45°"
+    },
+    {
+     "label": "C",
+     "text": "90°"
+    },
+    {
+     "label": "D",
+     "text": "180°"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "$\\tau = pE\\sin\\theta$ vanishes at 0° and 180°. At 0°, a small twist produces a torque back towards $\\vec E$: stable. At 180° it pushes further away: unstable."
+  },
+  {
+   "id": "PR-CF-14",
+   "type": "single_correct",
+   "concepts": [
+    "gauss"
+   ],
+   "question": "A charge $q$ sits at the centre of a cube. The flux through one face is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$q/\\varepsilon_0$"
+    },
+    {
+     "label": "B",
+     "text": "$q/(4\\varepsilon_0)$"
+    },
+    {
+     "label": "C",
+     "text": "$q/(6\\varepsilon_0)$"
+    },
+    {
+     "label": "D",
+     "text": "$q/(8\\varepsilon_0)$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "Total flux $q/\\varepsilon_0$ (Gauss), shared equally among 6 identical faces by symmetry."
+  },
+  {
+   "id": "PR-CF-15",
+   "type": "single_correct",
+   "concepts": [
+    "gauss"
+   ],
+   "question": "A charge sits just outside a closed surface. The net flux through the surface is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$q/\\varepsilon_0$"
+    },
+    {
+     "label": "B",
+     "text": "$q/(2\\varepsilon_0)$"
+    },
+    {
+     "label": "C",
+     "text": "zero"
+    },
+    {
+     "label": "D",
+     "text": "$-q/\\varepsilon_0$"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "C"
+    ]
+   },
+   "solution": "$q_{\\text{enc}} = 0$: every field line that enters also leaves."
+  },
+  {
+   "id": "PR-CF-16",
+   "type": "single_correct",
+   "concepts": [
+    "gaussapps"
+   ],
+   "question": "Inside a uniformly charged thin spherical shell, the field",
+   "options": [
+    {
+     "label": "A",
+     "text": "is zero everywhere"
+    },
+    {
+     "label": "B",
+     "text": "is largest at the centre"
+    },
+    {
+     "label": "C",
+     "text": "grows linearly with $r$"
+    },
+    {
+     "label": "D",
+     "text": "equals its value just outside"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "A Gaussian sphere inside encloses no charge, and by symmetry $E$ is the same all over it, so $E = 0$."
+  },
+  {
+   "id": "PR-CF-17",
+   "type": "single_correct",
+   "concepts": [
+    "gaussapps",
+    "superposition"
+   ],
+   "question": "Two large parallel sheets carry $+\\sigma$ and $-\\sigma$. The field between them and outside them is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\sigma/\\varepsilon_0$ between, 0 outside"
+    },
+    {
+     "label": "B",
+     "text": "$\\sigma/(2\\varepsilon_0)$ everywhere"
+    },
+    {
+     "label": "C",
+     "text": "0 between, $\\sigma/\\varepsilon_0$ outside"
+    },
+    {
+     "label": "D",
+     "text": "$\\sigma/\\varepsilon_0$ everywhere"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "value": [
+     "A"
+    ]
+   },
+   "solution": "Each sheet gives $\\sigma/(2\\varepsilon_0)$. Between, the two fields point the same way and add; outside they point opposite ways and cancel."
+  }
+ ]
+}

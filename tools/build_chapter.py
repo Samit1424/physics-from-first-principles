@@ -76,15 +76,22 @@ def neet_questions(cfg):
     url = f"https://huggingface.co/datasets/{cfg['dataset']}/resolve/main/{cfg['file']}"
     with urllib.request.urlopen(url, timeout=120) as r:
         rows = json.load(r)
-    by_key = {f"{x['file_name'][5:9]}_Q{x['original_question_num']}": x
-              for x in rows if x["category_en"].lower() == "physics"}
-    missing = [k for k in cfg["tags"] if k not in by_key]
-    if missing:
-        sys.exit(f"Not found in NEET dataset: {missing}")
+    by_key = {}
+    for x in rows:
+        if x["category_en"].lower() == "physics":
+            by_key.setdefault(f"{x['file_name'][5:9]}_Q{x['original_question_num']}", []).append(x)
+    # A few keys hold two different questions (e.g. 2024_Q20). Such a key must name
+    # a phrase from the wanted question: "2024_Q20|metal cube".
+    def pick(tag):
+        key, _, phrase = tag.partition("|")
+        hits = [x for x in by_key.get(key, []) if phrase.lower() in x["question"].lower()]
+        if len(hits) != 1:
+            sys.exit(f"NEET {tag}: {len(hits)} matches; add or fix a '|phrase' to pick one")
+        return key, hits[0]
     fix = lambda s: str(s).replace("\\\\", "\\")
     out = []
-    for key, tags in cfg["tags"].items():
-        x = by_key[key]
+    for tag, tags in cfg["tags"].items():
+        key, x = pick(tag)
         labels = [str(i + 1) for i in range(len(x["options"]))]  # NEET numbers options 1-4
         out.append({
             "id": f"NEET_{key}",

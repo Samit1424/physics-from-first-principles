@@ -80,8 +80,9 @@ function conceptStats(conceptId) {
 }
 
 // ---------- answer checking ----------
-function isCorrect(q, given) {
-  const a = q.answer;
+// "any_of": the official key accepts more than one answer (e.g. JEE Advanced 2026 P2 Q8).
+function isCorrect(q, given, a = q.answer) {
+  if (a.kind === "any_of") return a.value.some(alt => isCorrect(q, given, alt));
   if (a.kind === "option") {
     const want = [...a.value].sort().join();
     return [...given].sort().join() === want;
@@ -93,8 +94,8 @@ function isCorrect(q, given) {
   return false;
 }
 
-function answerText(q) {
-  const a = q.answer;
+function answerText(q, a = q.answer) {
+  if (a.kind === "any_of") return a.value.map(alt => answerText(q, alt)).join("  or  ");
   if (a.kind === "option") return a.value.join(", ");
   if (a.kind === "number") return String(a.value);
   if (a.kind === "range") return a.min === a.max ? String(a.min) : `${a.min} to ${a.max}`;
@@ -114,7 +115,7 @@ function renderConcepts() {
         <div class="card-head"><h3>${esc(c.name)}</h3><span class="pill ${s.label.cls}">${s.label.text}</span></div>
         <p>${esc(c.blurb)}</p>
         <div class="video ${isLive(c) ? "" : "empty"}">${isLive(c)
-          ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(c.video)}" title="${esc(c.name)}" allowfullscreen loading="lazy"></iframe>`
+          ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(c.video)}${c.start ? `?start=${Number(c.start)}` : ""}" title="${esc(c.name)}" allowfullscreen loading="lazy"></iframe>`
           : c.video ? `▶ Video premieres ${esc(premiere(c))}` : "Derivation video coming soon"}</div>
         <div class="card-foot"><span class="muted">JEE Adv ${count("JEE Advanced")} · NEET ${count("NEET")} · Practice ${count("Practice")}</span>
           ${released(c) ? `<button class="btn small" data-practice="${esc(c.id)}">Practise →</button>` : lockedBtn(c)}</div>
@@ -275,6 +276,10 @@ async function boot() {
   document.title = `${DATA.chapter.title} · Physics from First Principles`;
   $("#chapter-title").textContent = DATA.chapter.title;
   $("#chapter-sub").textContent = `Class ${DATA.chapter.class} · ${DATA.chapter.ncert}`;
+  $("#notes-link").href = `notes-${CHAPTER}.html`;
+  $("#handbook-link").href = `handbook-${CHAPTER}.html`;
+  document.querySelectorAll(".chapter-switch a").forEach(a =>
+    a.classList.toggle("current", new URLSearchParams(a.search).get("chapter") === CHAPTER));
   $("#f-concept").innerHTML += DATA.concepts.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("");
 
   // An open tab picks up each premiere without a reload: redraw just after the next one.
