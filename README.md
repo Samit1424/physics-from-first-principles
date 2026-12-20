@@ -1,4 +1,4 @@
-# Physics from First Principles: chapter practice site
+# Class 11 & 12 Physics: JEE & NEET (chapter practice site)
 
 Static site (free hosting on GitHub Pages / Cloudflare Pages). No backend; progress is saved in each student's browser.
 
