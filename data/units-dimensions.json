@@ -10,90 +10,112 @@
    "id": "units",
    "name": "Systems of units",
    "blurb": "Fundamental vs derived units, changing the base units, converting between systems.",
-   "video": "0LYdzOTHsSA",
-   "release": "2026-12-14T18:00:00+05:30",
-   "revise_at": "0:19",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "1:52",
    "revise_label": "the derivation of n₂ = n₁(u₁/u₂)",
-   "solved_in_video": {}
+   "solved_in_video": {
+    "2026_P2_Physics_Q14": "3:02"
+   },
+   "start": 30
   },
   {
    "id": "dimformula",
    "name": "Dimensional formula",
    "blurb": "Writing any physical quantity as powers of M, L, T, I and K.",
-   "video": "pQZpJ3xpR3I",
-   "release": "2026-12-14T18:00:00+05:30",
-   "revise_at": "0:12",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "4:42",
    "revise_label": "building M, L, T from definitions",
-   "solved_in_video": {}
+   "solved_in_video": {
+    "NEET_2021_Q14": "7:07",
+    "2025_P2_Physics_Q01": "7:46"
+   },
+   "start": 276
   },
   {
    "id": "homogeneity",
    "name": "Principle of homogeneity",
    "blurb": "Every term in a physical equation has the same dimensions — use it to find dimensions of constants.",
-   "video": "wcYugIOcE5M",
-   "release": "2026-12-14T18:00:00+05:30",
-   "revise_at": "0:30",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "9:56",
    "revise_label": "finding unknown dimensions",
-   "solved_in_video": {}
+   "solved_in_video": {
+    "NEET_2024_Q40": "10:49"
+   },
+   "start": 554
   },
   {
    "id": "method",
    "name": "Deriving relations by dimensions",
    "blurb": "Build a formula (or a dimensionless group) from a list of quantities by matching powers.",
-   "video": "RR-e-qwUuEI",
-   "release": "2026-12-15T06:00:00+05:30",
-   "revise_at": "0:09",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "12:04",
    "revise_label": "the pendulum derivation",
-   "solved_in_video": {}
+   "solved_in_video": {
+    "NEET_2021_Q28": "13:04",
+    "2024_P1_Physics_Q01": "13:51"
+   },
+   "start": 719
   },
   {
    "id": "limits",
    "name": "Limits of dimensional analysis",
    "blurb": "What dimensions can NOT tell you: numerical constants, dimensionless functions, sums of terms.",
-   "video": "9HW4VQ0eY6o",
-   "release": "2026-12-15T06:00:00+05:30",
-   "revise_at": "0:44",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "15:39",
    "revise_label": "what dimensions can't tell you",
-   "solved_in_video": {}
+   "solved_in_video": {},
+   "start": 894
   },
   {
    "id": "errors",
    "name": "Propagation of errors",
    "blurb": "Absolute, relative and percentage errors; how they combine in sums, products and powers.",
-   "video": "U3ekb8V4wVM",
-   "release": "2026-12-15T18:00:00+05:30",
-   "revise_at": "0:09",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "19:32",
    "revise_label": "deriving ΔZ/Z = pΔA/A + …",
    "solved_in_video": {
-    "2024_P2_Physics_Q08": "0:45",
-    "2018_P1_Physics_Q17": "1:30",
-    "2018_P1_Physics_Q18": "1:30"
-   }
+    "2024_P2_Physics_Q08": "20:06",
+    "NEET_2019_Q44": "20:44",
+    "NEET_2023_Q31": "21:20",
+    "2023_P1_Physics_Q10": "22:13"
+   },
+   "start": 970
   },
   {
    "id": "sigfig",
    "name": "Significant figures",
    "blurb": "Counting significant figures and rounding results of calculations correctly.",
-   "video": "kRsFPSmQTxo",
-   "release": "2026-12-15T18:00:00+05:30",
-   "revise_at": "0:11",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "25:19",
    "revise_label": "why the two rules differ",
    "solved_in_video": {
-    "NEET_2020_Q176": "0:27",
-    "2025_P1_Physics_Q06": "1:03"
-   }
+    "NEET_2020_Q176": "25:59",
+    "2025_P1_Physics_Q06": "26:33"
+   },
+   "start": 1435
   },
   {
    "id": "instruments",
    "name": "Vernier calipers & screw gauge",
    "blurb": "Least count, zero error and reading the instruments.",
-   "video": "v5GY5BSm9V0",
-   "release": "2026-12-15T18:00:00+05:30",
-   "revise_at": "0:19",
+   "video": "zY1Bq8GKuxc",
+   "release": "2026-12-20T09:00:00+05:30",
+   "revise_at": "27:46",
    "revise_label": "deriving the least count",
    "solved_in_video": {
-    "NEET_2018_Q37": "0:42"
-   }
+    "2018_P2_Physics_Q11": "29:07",
+    "NEET_2020_Q146": "31:10",
+    "NEET_2018_Q37": "31:33",
+    "2026_P2_Physics_Q10": "32:17"
+   },
+   "start": 1649
   }
  ],
  "questions": [
