@@ -273,7 +273,7 @@ function practiseConcept(id) {
 async function boot() {
   DATA = await (await fetch(`data/${CHAPTER}.json`)).json();
   conceptById = Object.fromEntries(DATA.concepts.map(c => [c.id, c]));
-  document.title = `${DATA.chapter.title} · Physics from First Principles`;
+  document.title = `${DATA.chapter.title} · Class 11 & 12 Physics: JEE & NEET`;
   $("#chapter-title").textContent = DATA.chapter.title;
   $("#chapter-sub").textContent = `Class ${DATA.chapter.class} · ${DATA.chapter.ncert}`;
   $("#notes-link").href = `notes-${CHAPTER}.html`;
