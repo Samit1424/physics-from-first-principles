@@ -105,7 +105,7 @@ function answerText(q, a = q.answer) {
 // ---------- views ----------
 function renderConcepts() {
   const el = $("#view-concepts");
-  el.innerHTML = `<p class="lead">Each concept has a derivation video and its own questions.
+  el.innerHTML = `<p class="lead">Each concept has its own questions, and a video where one is ready.
     Your progress is tracked <b>per concept</b>, so you know exactly what to revise.</p>
     <div class="grid">${DATA.concepts.map(c => {
       const s = conceptStats(c.id);

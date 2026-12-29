@@ -9,113 +9,47 @@
   {
    "id": "charge",
    "name": "Electric charge",
-   "blurb": "Charging by rubbing, quantisation q = ne, conservation and additivity.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T06:00:00+05:30",
-   "revise_at": "0:24",
-   "revise_label": "the three properties of charge",
-   "solved_in_video": {},
-   "start": 24
+   "blurb": "Charging by rubbing, quantisation q = ne, conservation and additivity."
   },
   {
    "id": "coulomb",
    "name": "Coulomb's law",
-   "blurb": "Force between point charges, vector form, electric vs gravitational force.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T06:00:00+05:30",
-   "revise_at": "3:21",
-   "revise_label": "Coulomb's law and its vector form",
-   "solved_in_video": {
-    "NEET_2019_Q37": "5:42"
-   },
-   "start": 201
+   "blurb": "Force between point charges, vector form, electric vs gravitational force."
   },
   {
    "id": "superposition",
    "name": "Forces between multiple charges",
-   "blurb": "Superposition: add pairwise forces as vectors.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T06:00:00+05:30",
-   "revise_at": "7:01",
-   "revise_label": "the superposition principle",
-   "solved_in_video": {},
-   "start": 421
+   "blurb": "Superposition: add pairwise forces as vectors."
   },
   {
    "id": "field",
    "name": "Electric field",
-   "blurb": "E = F/q₀, field of a point charge and of a system of charges.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T06:00:00+05:30",
-   "revise_at": "9:12",
-   "revise_label": "the definition of E",
-   "solved_in_video": {
-    "NEET_2018_Q22": "9:59"
-   },
-   "start": 552
+   "blurb": "E = F/q₀, field of a point charge and of a system of charges."
   },
   {
    "id": "flux",
    "name": "Field lines and electric flux",
-   "blurb": "Rules for field lines, flux ΔΦ = E·ΔS.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T06:00:00+05:30",
-   "revise_at": "11:16",
-   "revise_label": "the definition of flux",
-   "solved_in_video": {},
-   "start": 676
+   "blurb": "Rules for field lines, flux ΔΦ = E·ΔS."
   },
   {
    "id": "dipole",
    "name": "Electric dipole",
-   "blurb": "Dipole moment, axial and equatorial fields, the 1/r³ fall-off.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T18:00:00+05:30",
-   "revise_at": "13:55",
-   "revise_label": "the axial field derivation",
-   "solved_in_video": {
-    "NEET_2022_Q42": "17:08"
-   },
-   "start": 835
+   "blurb": "Dipole moment, axial and equatorial fields, the 1/r³ fall-off."
   },
   {
    "id": "torque",
    "name": "Dipole in a uniform field",
-   "blurb": "Zero net force, torque τ = p × E, stable and unstable equilibrium.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T18:00:00+05:30",
-   "revise_at": "18:04",
-   "revise_label": "the torque derivation",
-   "solved_in_video": {
-    "NEET_2023_Q2": "19:12"
-   },
-   "start": 1084
+   "blurb": "Zero net force, torque τ = p × E, stable and unstable equilibrium."
   },
   {
    "id": "gauss",
    "name": "Gauss's law",
-   "blurb": "Flux through a closed surface = q_enc/ε₀; continuous charge distributions.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T18:00:00+05:30",
-   "revise_at": "20:18",
-   "revise_label": "Gauss's law from a sphere",
-   "solved_in_video": {
-    "2022_P2_Physics_Q06": "22:35"
-   },
-   "start": 1218
+   "blurb": "Flux through a closed surface = q_enc/ε₀; continuous charge distributions."
   },
   {
    "id": "gaussapps",
    "name": "Applications of Gauss's law",
-   "blurb": "Infinite line, infinite sheet, spherical shell.",
-   "video": "KSYCI_PmWvc",
-   "release": "2026-12-16T18:00:00+05:30",
-   "revise_at": "23:54",
-   "revise_label": "the line, sheet and shell fields",
-   "solved_in_video": {
-    "NEET_2019_Q36": "26:07"
-   },
-   "start": 1434
+   "blurb": "Infinite line, infinite sheet, spherical shell."
   }
  ],
  "questions": [
